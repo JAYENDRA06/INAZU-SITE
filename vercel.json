@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "inazu.app" }],
+      "destination": "https://www.inazu.app/",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!\\.well-known).*)",
+      "has": [{ "type": "host", "value": "inazu.app" }],
+      "destination": "https://www.inazu.app/:path",
+      "permanent": true
+    }
+  ]
+}
