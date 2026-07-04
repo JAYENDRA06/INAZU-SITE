@@ -6,6 +6,7 @@ import {
   BarChart3,
   CalendarRange,
   Flag,
+  Images,
   Newspaper,
   Save,
   Share2,
@@ -53,14 +54,26 @@ const liveFeatures = [
     title: "Profile sharing",
     description: "Share your profile link from the app—friends open it in INAZU or on inazu.app.",
   },
+  {
+    key: "activity-sharing",
+    icon: Share2,
+    title: "Activity sharing",
+    description: "Share ride recaps with cards, links, WhatsApp, and Instagram Stories.",
+  },
+  {
+    key: "memories",
+    icon: Images,
+    title: "Memories",
+    description: "Add photos to your activities and browse them on your profile.",
+  },
 ];
 
 const plannedFeatures = [
   {
-    key: "ride-sharing",
-    icon: Share2,
-    title: "Ride sharing",
-    description: "Share saved ride recaps with friends and family.",
+    key: "lap-sprint-recording",
+    icon: TimerReset,
+    title: "Lap & sprint recording",
+    description: "In development — lap splits and sprint segments with cleaner timing and comparisons.",
   },
   {
     key: "crew-groups",
@@ -73,12 +86,6 @@ const plannedFeatures = [
     icon: UsersRound,
     title: "Group rides",
     description: "Organize and ride together with your crew.",
-  },
-  {
-    key: "lap-recording",
-    icon: TimerReset,
-    title: "Lap recording",
-    description: "Lap-by-lap tracking for deeper session analysis.",
   },
   {
     key: "go-karting",

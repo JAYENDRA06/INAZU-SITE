@@ -20,6 +20,14 @@ export const playStoreUrl =
   process.env.NEXT_PUBLIC_PLAY_STORE_URL ??
   "https://play.google.com/store/apps/details?id=com.jayendra.inazu";
 
+/** Closed Android beta (Play Console testing track). */
+export const androidBetaGroupUrl = "https://groups.google.com/g/inazu-testers";
+
+export const androidBetaTestingUrl =
+  "https://play.google.com/apps/testing/com.jayendra.inazu";
+
+export const androidBetaPagePath = "/android-beta";
+
 export const authApiUrl =
   process.env.NEXT_PUBLIC_AUTH_API_URL?.replace(/\/$/, "") ??
   "https://authservice.inazu.app";
@@ -71,6 +79,7 @@ export const publicRoutes = [
   { path: "/ride-tracking", changeFrequency: "monthly" as const, priority: 0.85 },
   { path: "/vehicle-garage", changeFrequency: "monthly" as const, priority: 0.8 },
   { path: "/delete-account", changeFrequency: "monthly" as const, priority: 0.5 },
+  { path: "/android-beta", changeFrequency: "weekly" as const, priority: 0.85 },
   { path: "/support", changeFrequency: "monthly" as const, priority: 0.6 },
   { path: "/privacy", changeFrequency: "monthly" as const, priority: 0.4 },
   { path: "/terms", changeFrequency: "monthly" as const, priority: 0.4 },

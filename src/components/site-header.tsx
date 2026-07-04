@@ -5,12 +5,13 @@ import Link from "next/link";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { siteTagline, appStoreUrl } from "@/lib/site-config";
+import { androidBetaPagePath, siteTagline, appStoreUrl } from "@/lib/site-config";
 
 const links = [
   { href: "/#capabilities", label: "Features" },
-  { href: "/faq", label: "FAQ" },
   { href: "/#roadmap", label: "Roadmap" },
+  { href: androidBetaPagePath, label: "Android beta" },
+  { href: "/faq", label: "FAQ" },
   { href: "/support", label: "Support" },
   { href: "/privacy", label: "Privacy" },
   { href: "/terms", label: "Terms" },

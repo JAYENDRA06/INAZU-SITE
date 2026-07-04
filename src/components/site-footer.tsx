@@ -1,10 +1,11 @@
 import Image from "next/image";
 
-import { appStoreUrl } from "@/lib/site-config";
+import { androidBetaPagePath, appStoreUrl } from "@/lib/site-config";
 
 const footerLinks = [
   { label: "Features", href: "/#capabilities" },
   { label: "FAQ", href: "/faq" },
+  { label: "Android beta", href: androidBetaPagePath },
   { label: "Support", href: "/support" },
   { label: "Privacy", href: "/privacy" },
   { label: "Delete account", href: "/delete-account" },

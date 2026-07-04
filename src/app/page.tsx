@@ -14,7 +14,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { buildPageMetadata } from "@/lib/seo";
-import { appStoreUrl } from "@/lib/site-config";
+import { androidBetaPagePath, appStoreUrl } from "@/lib/site-config";
 import { homePageJsonLdGraph } from "@/lib/structured-data";
 
 export const metadata = buildPageMetadata({
@@ -56,7 +56,7 @@ export default function Home() {
             <div className="inline-flex w-fit items-center gap-2 rounded-full border border-(--border-soft) bg-(--surface) px-3 py-1.5">
               <span className="h-2 w-2 rounded-full bg-(--accent)" />
               <span className="font-mono text-[0.65rem] uppercase tracking-[0.12em] text-(--text-muted)">
-                Now on the App Store · iPhone
+                App Store · Android closed beta
               </span>
             </div>
 
@@ -71,7 +71,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="flex flex-col gap-3 sm:flex-row">
+            <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a
                 href={appStoreUrl}
                 target="_blank"
@@ -81,8 +81,8 @@ export default function Home() {
                 Download on the App Store
                 <ArrowRight className="h-4 w-4" />
               </a>
-              <a href="#capabilities" className="btn-ghost">
-                Explore features
+              <a href={androidBetaPagePath} className="btn-ghost">
+                Join Android beta
               </a>
             </div>
 
@@ -163,11 +163,11 @@ export default function Home() {
               <div className="max-w-xl">
                 <p className="label-xs">Download</p>
                 <h2 className="mt-3 font-display text-3xl font-bold text-(--text-strong) sm:text-4xl">
-                  Get INAZU on iPhone
+                  Get INAZU on iPhone — Android beta open
                 </h2>
                 <p className="mt-4 text-base leading-7 text-(--text-muted)">
-                  Track rides, save recaps, and manage your garage—free on the App Store. Built for bike and car
-                  enthusiasts who want one home for their sessions.
+                  Track rides, save recaps, and manage your garage—free on the App Store. Android is in closed
+                  testing: join the tester group and install from Play.
                 </p>
               </div>
               <div className="flex shrink-0 flex-col gap-3">
@@ -179,7 +179,12 @@ export default function Home() {
                 >
                   Download on the App Store
                 </a>
-                <p className="text-center text-xs text-(--text-muted)">Free · iPhone · Requires iOS 15.1+</p>
+                <a href={androidBetaPagePath} className="btn-ghost min-w-52 justify-center">
+                  Join Android beta
+                </a>
+                <p className="text-center text-xs text-(--text-muted)">
+                  Free · iPhone · Android closed testing
+                </p>
               </div>
             </div>
           </div>
