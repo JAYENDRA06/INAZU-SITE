@@ -32,12 +32,11 @@ export function AppStoreCta({
 
 type ContentPageShellProps = {
   children: React.ReactNode;
-  breadcrumbs?: { name: string; path: string }[];
 };
 
 export function ContentPageShell({ children }: ContentPageShellProps) {
   return (
-    <div className="mx-auto mt-12 w-full max-w-3xl">
+    <div className="mx-auto mt-12 w-full max-w-3xl pb-16">
       {children}
     </div>
   );

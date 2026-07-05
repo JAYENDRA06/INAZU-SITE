@@ -64,7 +64,9 @@ export function softwareApplicationJsonLd() {
       "Garage-linked vehicle and profile statistics",
       "Weekly and monthly progress views",
       "Speed vs distance charts and ride notes",
-      "Friend requests and social connections",
+      "Activity photos and Memories on profile",
+      "Activity sharing with cards, links, WhatsApp, and Instagram Stories",
+      "Profile sharing and friend requests",
     ],
     publisher: { "@id": `${siteUrl}/#organization` },
   };

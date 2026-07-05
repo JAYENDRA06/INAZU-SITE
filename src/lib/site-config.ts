@@ -7,7 +7,7 @@ export const siteName = "INAZU";
 export const siteTagline = "Your ride companion";
 
 export const defaultDescription =
-  "INAZU is built for bike and car enthusiasts—starting with ride tracking, saved recaps, garage stats, and progress. One place to grow from your first session onward.";
+  "INAZU is built for bike and car enthusiasts—ride tracking, saved recaps, garage, memories, sharing, and stats in one profile.";
 
 export const contactEmail = "hello@inazu.app";
 
@@ -68,6 +68,12 @@ export const keywords = [
   "garage stats tracker",
   "follow riders app",
   "your ride companion",
+  "ride sharing app",
+  "share motorcycle ride",
+  "ride memories app",
+  "rider profile app",
+  "inazu sharing",
+  "inazu memories",
 ] as const;
 
 export const publicRoutes = [
@@ -78,6 +84,9 @@ export const publicRoutes = [
   { path: "/bike-ride-tracker", changeFrequency: "monthly" as const, priority: 0.85 },
   { path: "/ride-tracking", changeFrequency: "monthly" as const, priority: 0.85 },
   { path: "/vehicle-garage", changeFrequency: "monthly" as const, priority: 0.8 },
+  { path: "/share-rides", changeFrequency: "monthly" as const, priority: 0.8 },
+  { path: "/ride-memories", changeFrequency: "monthly" as const, priority: 0.8 },
+  { path: "/rider-profile", changeFrequency: "monthly" as const, priority: 0.8 },
   { path: "/delete-account", changeFrequency: "monthly" as const, priority: 0.5 },
   { path: "/android-beta", changeFrequency: "weekly" as const, priority: 0.85 },
   { path: "/support", changeFrequency: "monthly" as const, priority: 0.6 },

@@ -3,7 +3,7 @@ import Image from "next/image";
 import { androidBetaPagePath, appStoreUrl } from "@/lib/site-config";
 
 const footerLinks = [
-  { label: "Features", href: "/#capabilities" },
+  { label: "Features", href: "/#features" },
   { label: "FAQ", href: "/faq" },
   { label: "Android beta", href: androidBetaPagePath },
   { label: "Support", href: "/support" },
@@ -14,6 +14,9 @@ const footerLinks = [
 
 const guideLinks = [
   { label: "Ride tracking", href: "/ride-tracking" },
+  { label: "Share rides", href: "/share-rides" },
+  { label: "Ride memories", href: "/ride-memories" },
+  { label: "Rider profile", href: "/rider-profile" },
   { label: "Motorcycle tracker", href: "/motorcycle-ride-tracker" },
   { label: "Car trip tracker", href: "/car-trip-tracker" },
   { label: "Bike ride tracker", href: "/bike-ride-tracker" },
@@ -22,7 +25,7 @@ const guideLinks = [
 
 export function SiteFooter() {
   return (
-    <footer className="section-shell mx-auto mt-20 w-full max-w-7xl border-t border-(--border-soft) px-4 py-12 sm:px-6 lg:px-8">
+    <footer className="section-shell mx-auto w-full max-w-7xl border-t border-(--border-soft) px-4 py-10 sm:px-6 lg:px-8">
       <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:justify-between">
         <div className="flex items-start gap-4">
           <span
@@ -34,7 +37,7 @@ export function SiteFooter() {
           <div>
             <p className="font-display text-lg font-bold text-(--text-strong)">INAZU</p>
             <p className="mt-2 max-w-xs text-sm leading-6 text-(--text-muted)">
-              For bike and car enthusiasts—track rides, save recaps, and build momentum from one place.
+              For bike and car enthusiasts.
             </p>
           </div>
         </div>

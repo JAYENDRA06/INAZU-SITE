@@ -206,10 +206,127 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Built for enthusiasts",
-        body: "INAZU treats your garage as part of your identity as a rider or driver—not an afterthought. Share your profile from the app today; ride sharing is on the roadmap next.",
+        body: "INAZU treats your garage as part of your identity as a rider or driver—not an afterthought. Show your fleet on your public profile and share rides or your profile link straight from the app.",
       },
     ],
-    relatedSlugs: ["ride-tracking", "motorcycle-ride-tracker", "car-trip-tracker"],
+    relatedSlugs: ["ride-tracking", "rider-profile", "share-rides"],
+  },
+  "share-rides": {
+    slug: "share-rides",
+    eyebrow: "Sharing",
+    title: "Share Rides & Activity Cards on iPhone",
+    description:
+      "Share motorcycle and car rides from INAZU on iPhone. Activity cards, links, WhatsApp, and Stories—built for bike and car enthusiasts who want to show their sessions.",
+    keywords: [
+      "share motorcycle ride",
+      "share ride stats",
+      "ride sharing app iphone",
+      "inazu share ride",
+      "activity sharing app",
+      "share car trip stats",
+      "motorcycle ride card share",
+    ],
+    intro:
+      "Finished a ride worth talking about? INAZU lets you share saved sessions as clean activity cards—route, stats, and your vehicle—without screenshots or extra editing.",
+    sections: [
+      {
+        title: "Share from any saved ride",
+        body: "Open a saved recap and share it as a card or link. INAZU formats your session stats and route so friends see what mattered on that ride—not a cluttered export.",
+        bullets: [
+          "Share cards from saved ride recaps",
+          "Copy a link to open in the app or browser",
+          "Send to WhatsApp or Instagram Stories",
+          "Works for bike and car sessions",
+        ],
+      },
+      {
+        title: "Profile links too",
+        body: "Share your INAZU profile so others can see your garage, stats, and public activity. One link from the app—no separate social account required.",
+      },
+      {
+        title: "You stay in control",
+        body: "Sharing is always optional. Use a private profile to hide stats and activities, or keep things public when you want other riders to find you.",
+      },
+    ],
+    relatedSlugs: ["rider-profile", "ride-tracking", "motorcycle-ride-tracker"],
+  },
+  "ride-memories": {
+    slug: "ride-memories",
+    eyebrow: "Memories",
+    title: "Ride Memories & Photos for Bikes & Cars",
+    description:
+      "Add photos to rides and your INAZU profile on iPhone. Save ride memories alongside GPS recaps—built for motorcycle, car, and bike enthusiasts.",
+    keywords: [
+      "ride memories app",
+      "motorcycle ride photos",
+      "car trip photos app",
+      "inazu memories",
+      "ride photo journal",
+      "cycling ride memories",
+      "gps ride photos iphone",
+    ],
+    intro:
+      "Stats tell part of the story. INAZU Memories lets you attach photos to rides and your profile so every session can carry the moments that made it worth saving.",
+    sections: [
+      {
+        title: "Photos on your rides",
+        body: "Add images to saved ride recaps and build a visual history alongside your GPS path and stats. Great for scenic loops, group rides, and trips you want to reopen later.",
+        bullets: [
+          "Attach photos to saved ride recaps",
+          "Keep memories tied to the right session",
+          "Review route, stats, and photos in one place",
+          "Works for bikes, motorcycles, and cars",
+        ],
+      },
+      {
+        title: "Memories on your profile",
+        body: "Your profile can show more than numbers. Add photos that represent how you ride—your garage, your crew, or the roads you keep coming back to.",
+      },
+      {
+        title: "Part of your ride companion",
+        body: "Memories sit alongside GPS tracking, saved recaps, and your garage in one INAZU profile. Track the ride, save the recap, add the photo—without switching apps.",
+      },
+    ],
+    relatedSlugs: ["share-rides", "ride-tracking", "vehicle-garage"],
+  },
+  "rider-profile": {
+    slug: "rider-profile",
+    eyebrow: "Profile",
+    title: "Rider Profile for Bikes & Cars on iPhone",
+    description:
+      "Build a public rider or driver profile on INAZU for iPhone. Garage, stats, memories, activity history, and a shareable profile link for bike and car enthusiasts.",
+    keywords: [
+      "rider profile app",
+      "motorcycle rider profile",
+      "driver profile app iphone",
+      "inazu profile",
+      "share rider profile",
+      "bike enthusiast profile",
+      "car enthusiast profile app",
+    ],
+    intro:
+      "Your INAZU profile is one home for how you ride—garage, weekly and monthly stats, saved activities, memories, and a link you can share with other enthusiasts.",
+    sections: [
+      {
+        title: "Garage and stats in one place",
+        body: "Show the bikes and cars you ride, plus distance and activity totals over time. Weekly and monthly views help you see momentum without digging through separate apps.",
+        bullets: [
+          "Public garage for bikes and cars",
+          "Weekly and monthly distance stats",
+          "Saved ride history on your profile",
+          "Private profile option when you prefer",
+        ],
+      },
+      {
+        title: "Share your profile link",
+        body: "Copy your INAZU profile URL and send it anywhere. Friends can see your public garage, stats, and activities—then follow you in the app.",
+      },
+      {
+        title: "Connect with other riders",
+        body: "Search for users, send friend requests, and follow riders and drivers who share your interests. INAZU is built for enthusiasts—not anonymous leaderboards.",
+      },
+    ],
+    relatedSlugs: ["vehicle-garage", "share-rides", "bike-ride-tracker"],
   },
 };
 

@@ -64,6 +64,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     description: profileDescription(profile),
     path: `/u/${profile.username}`,
     keywords: ["inazu profile", profile.username, "ride tracker profile"],
+    noIndex: profile.is_private,
   });
 }
 

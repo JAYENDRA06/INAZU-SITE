@@ -7,7 +7,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "What is INAZU?",
     answer:
-      "INAZU is a free ride companion for bike and car enthusiasts on iPhone. Track rides with GPS, save session recaps, manage a garage of your vehicles, view weekly progress, and connect with other riders—all in one app.",
+      "INAZU is a free ride companion for bike and car enthusiasts on iPhone. Track rides with GPS, save session recaps, manage your garage, add photos as memories, share rides and your profile, and connect with other riders—all in one app.",
   },
   {
     question: "Is INAZU free?",
@@ -42,7 +42,22 @@ export const faqItems: FaqItem[] = [
   {
     question: "What do I get when I save a ride?",
     answer:
-      "When you finish and save, you get a full recap: your route on the map, session stats, a speed vs distance chart, and any title or notes you added. Garage and profile totals update on save.",
+      "When you finish and save, you get a full recap: your route on the map, session stats, a speed vs distance chart, and any title or notes you added. You can also attach photos as memories. Garage and profile totals update on save.",
+  },
+  {
+    question: "How do I share a ride?",
+    answer:
+      "Open any saved ride recap and tap share. INAZU creates an activity card with your route and stats that you can send as a link, to WhatsApp, or to Instagram Stories. Sharing is optional—you control what you post.",
+  },
+  {
+    question: "What are Memories in INAZU?",
+    answer:
+      "Memories let you add photos to saved rides and your profile. Keep scenic shots, group rides, or trip highlights alongside your GPS recaps so each session tells more than just the stats.",
+  },
+  {
+    question: "Can I share my INAZU profile?",
+    answer:
+      "Yes. Copy your profile link from the app and share it anywhere. Others can see your public garage, stats, and activities—or request to follow you. Use a private profile if you prefer to keep things hidden.",
   },
   {
     question: "Can I edit or delete past activities?",
@@ -72,12 +87,12 @@ export const faqItems: FaqItem[] = [
   {
     question: "How do I delete my INAZU account?",
     answer:
-      "You can delete your account from Settings in the app, or request deletion at inazu.app/delete-account. See our Privacy Policy for details on data removal.",
+      "You can delete your account from Settings in the app, or request deletion at www.inazu.app/delete-account. See our Privacy Policy for details on data removal.",
   },
   {
     question: "What's coming next to INAZU?",
     answer:
-      "INAZU is stage one of a broader platform. Profile sharing is available today. Coming next: ride sharing, crew groups, group rides, lap recording, go-karting sessions, and a user feed. Ride tracking, recaps, garage, and progress are live now.",
+      "Ride sharing, profile sharing, memories, and friend requests are live today. Coming next: crew groups, group rides, lap recording, go-karting sessions, and a user feed.",
   },
   {
     question: "How do I contact INAZU support?",
