@@ -261,12 +261,21 @@ body::after {
   z-index: 1;
 }
 
-.ride-demo-video::-webkit-media-controls {
-  display: none !important;
+.ride-demo-video {
+  pointer-events: none;
+  -webkit-touch-callout: none;
 }
 
-.ride-demo-video::-webkit-media-controls-enclosure {
+.ride-demo-video::-webkit-media-controls,
+.ride-demo-video::-webkit-media-controls-enclosure,
+.ride-demo-video::-webkit-media-controls-panel,
+.ride-demo-video::-webkit-media-controls-start-playback-button,
+.ride-demo-video::-webkit-media-controls-play-button,
+.ride-demo-video::-webkit-media-controls-overlay-play-button {
   display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  -webkit-appearance: none;
 }
 
 a {
