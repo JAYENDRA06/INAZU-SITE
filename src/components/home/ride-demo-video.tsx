@@ -8,19 +8,25 @@ type Props = {
   className?: string;
 };
 
-function prepareVideo(video: HTMLVideoElement) {
+function configureVideo(video: HTMLVideoElement) {
   video.muted = true;
   video.defaultMuted = true;
+  video.playsInline = true;
+  video.loop = true;
+  video.controls = false;
+  video.setAttribute("muted", "");
   video.setAttribute("playsinline", "");
   video.setAttribute("webkit-playsinline", "");
 }
 
 async function tryPlay(video: HTMLVideoElement) {
-  prepareVideo(video);
-  try {
-    await video.play();
-  } catch {
-    // iOS may reject until the element is visible or media is ready.
+  configureVideo(video);
+  if (video.paused) {
+    try {
+      await video.play();
+    } catch {
+      // Safari may defer playback until the element is visible.
+    }
   }
 }
 
@@ -31,7 +37,9 @@ export function RideDemoVideo({ className = "" }: Props) {
     const video = videoRef.current;
     if (!video) return;
 
-    prepareVideo(video);
+    configureVideo(video);
+    video.src = HOME_RIDE_DEMO_VIDEO;
+    video.load();
 
     const play = () => {
       void tryPlay(video);
@@ -45,21 +53,24 @@ export function RideDemoVideo({ className = "" }: Props) {
           video.pause();
         }
       },
-      { threshold: 0.2 },
+      { threshold: 0.15, rootMargin: "0px 0px -5% 0px" },
     );
 
     observer.observe(video);
-    video.addEventListener("loadeddata", play);
+
+    video.addEventListener("loadedmetadata", play);
     video.addEventListener("canplay", play);
 
-    if (video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
-      play();
-    }
+    const unlock = () => play();
+    window.addEventListener("touchstart", unlock, { once: true, passive: true });
+
+    play();
 
     return () => {
       observer.disconnect();
-      video.removeEventListener("loadeddata", play);
+      video.removeEventListener("loadedmetadata", play);
       video.removeEventListener("canplay", play);
+      window.removeEventListener("touchstart", unlock);
     };
   }, []);
 
@@ -67,7 +78,6 @@ export function RideDemoVideo({ className = "" }: Props) {
     <IPhoneMock align="end" className={className} size="md">
       <video
         ref={videoRef}
-        src={HOME_RIDE_DEMO_VIDEO}
         autoPlay
         loop
         muted
@@ -75,8 +85,6 @@ export function RideDemoVideo({ className = "" }: Props) {
         preload="auto"
         disablePictureInPicture
         disableRemotePlayback
-        controls={false}
-        controlsList="nodownload noplaybackrate noremoteplayback"
         className="ride-demo-video absolute inset-0 h-full w-full scale-[1.04] object-cover object-[center_top] select-none"
         aria-hidden
         tabIndex={-1}
