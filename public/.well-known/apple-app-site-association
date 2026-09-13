@@ -4,11 +4,11 @@
     "details": [
       {
         "appIDs": ["C429SFS8X5.com.jayendra.inazu"],
-        "paths": ["/u/*"],
+        "paths": ["/u/*", "/a/*", "/crews/*"],
         "components": [
-          {
-            "/": "/u/*"
-          }
+          { "/": "/u/*" },
+          { "/": "/a/*" },
+          { "/": "/crews/*" }
         ]
       }
     ]

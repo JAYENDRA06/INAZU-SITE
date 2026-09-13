@@ -53,6 +53,8 @@ export function HeroRoute() {
   });
 
   const pathProgress = useTransform(scrollYProgress, [0, 1], [0, 1]);
+  // Keep the hero car in the first viewport only — otherwise it floats over Modes and looks broken.
+  const routeOpacity = useTransform(scrollYProgress, [0, 0.12, 0.22], [1, 0.45, 0]);
 
   useMotionValueEvent(pathProgress, "change", (value) => {
     const path = pathRef.current;
@@ -67,7 +69,7 @@ export function HeroRoute() {
   }, []);
 
   return (
-    <div className="home-route-fixed" aria-hidden>
+    <motion.div className="home-route-fixed" style={{ opacity: routeOpacity }} aria-hidden>
       <svg viewBox="0 0 1200 440" preserveAspectRatio="xMidYMid slice" className="home-route-svg">
         <path className="home-route-track" d={HERO_ROUTE_PATH} />
         <motion.path className="home-route-fill" d={HERO_ROUTE_PATH} style={{ pathLength: pathProgress }} />
@@ -79,6 +81,6 @@ export function HeroRoute() {
         />
         <RaceCarMarker pose={marker} />
       </svg>
-    </div>
+    </motion.div>
   );
 }

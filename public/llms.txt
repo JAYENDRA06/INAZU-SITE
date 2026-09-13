@@ -4,7 +4,22 @@
 
 ## About
 
-INAZU helps riders record GPS sessions, save ride recaps, manage a garage of bikes and cars, add memories, share rides and profiles, and view weekly progress. Available on the App Store for iPhone; Android beta available.
+INAZU helps riders and drivers record GPS sessions in Standard, Sprint, and Circuit modes, join crews and group rides, climb leaderboards, save ride recaps and memories, manage a garage of bikes and cars, and share rides and profiles. Available on the App Store for iPhone; Android beta available.
+
+Story: https://www.inazu.app/about
+
+## Ride modes
+
+- Standard: free roam GPS tracking
+- Sprint: drop a finish pin and race the clock
+- Circuit: draw a start/finish gate and time every lap (go-karts, track days, loops)
+
+## Crews
+
+Create a crew, send an invite link, post group rides, ride together, then keep photos and a leaderboard for that night.
+
+- Public profile: https://www.inazu.app/u/{username}
+- Shared activity: https://www.inazu.app/a/{rideId}
 
 ## Download
 
@@ -14,6 +29,9 @@ INAZU helps riders record GPS sessions, save ride recaps, manage a garage of bik
 ## Key pages
 
 - Home: https://www.inazu.app/
+- About: https://www.inazu.app/about
+- Ride modes: https://www.inazu.app/ride-modes
+- Crews: https://www.inazu.app/crews
 - FAQ: https://www.inazu.app/faq
 - Support: https://www.inazu.app/support
 - Delete account: https://www.inazu.app/delete-account

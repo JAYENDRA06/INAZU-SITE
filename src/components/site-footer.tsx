@@ -3,6 +3,7 @@ import Image from "next/image";
 import { androidBetaPagePath, appStoreUrl } from "@/lib/site-config";
 
 const footerLinks = [
+  { label: "About", href: "/about" },
   { label: "Features", href: "/#features" },
   { label: "FAQ", href: "/faq" },
   { label: "Android beta", href: androidBetaPagePath },

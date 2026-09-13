@@ -15,11 +15,12 @@ export function HomeHero() {
           <div className="max-w-xl">
             <p className="font-mono text-xs uppercase tracking-[0.2em] text-(--accent)">{siteTagline}</p>
             <h1 className="mt-4 font-display text-[clamp(2.5rem,7vw,4.5rem)] font-bold leading-[1.02] tracking-tight text-(--text-strong)">
-              One home for
-              <span className="text-(--accent)"> bike & car enthusiasts</span>
+              Race the map.
+              <span className="text-(--accent)"> Keep the crew.</span>
             </h1>
             <p className="mt-5 max-w-md text-base leading-7 text-(--text-muted)">
-              Track rides with GPS, save recaps, manage your garage, and share sessions — without the clutter.
+              GPS rides with Standard, Sprint, and Circuit modes — plus crews, group rides, and
+              leaderboards for the people you actually ride with.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">

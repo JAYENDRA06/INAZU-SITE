@@ -8,10 +8,12 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { androidBetaPagePath, appStoreUrl, siteTagline } from "@/lib/site-config";
 
 const links = [
+  { href: "/#modes", label: "Modes" },
+  { href: "/#crews", label: "Crews" },
+  { href: "/#leaderboards", label: "Boards" },
   { href: "/#features", label: "Features" },
-  { href: "/#roadmap", label: "Roadmap" },
+  { href: "/about", label: "About" },
   { href: androidBetaPagePath, label: "Android beta" },
-  { href: "/faq", label: "FAQ" },
 ];
 
 export function SiteHeader() {

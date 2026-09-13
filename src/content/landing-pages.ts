@@ -46,7 +46,7 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Recaps worth reopening",
-        body: "Every saved ride includes your full path, session stats, a speed vs distance chart, and any notes you added. Build a history of favorite loops and long hauls without treating every ride like a leaderboard.",
+        body: "Every saved ride includes your full path, session stats, a speed vs distance chart, and any notes you added. Keep touring days for you — race nights belong on Sprint, Circuit, and crew boards when you want the rivalry.",
       },
       {
         title: "Your garage, your bikes",
@@ -323,14 +323,101 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Connect with other riders",
-        body: "Search for users, send friend requests, and follow riders and drivers who share your interests. INAZU is built for enthusiasts—not anonymous leaderboards.",
+        body: "Search for users, send friend requests, and follow riders and drivers who share your interests. Climb following and global boards — or keep rivalries inside your crew where the mode actually matters.",
       },
     ],
-    relatedSlugs: ["vehicle-garage", "share-rides", "bike-ride-tracker"],
+    relatedSlugs: ["vehicle-garage", "share-rides", "crews"],
+  },
+  "ride-modes": {
+    slug: "ride-modes",
+    eyebrow: "Modes",
+    title: "Standard, Sprint & Circuit Ride Modes",
+    description:
+      "INAZU ride modes for bikes and cars: Standard free roam, Sprint finish-line races, and Circuit lap timing for go-karts and track days — GPS you can trust on real roads.",
+    keywords: [
+      "inazu sprint",
+      "inazu circuit",
+      "go kart tracker",
+      "gps lap timer",
+      "sprint race tracker",
+      "ride modes app",
+      "circuit mode gps",
+    ],
+    intro:
+      "Same GPS core, three different games. Standard for open roads, Sprint when you drop a finish and race the clock, Circuit when you draw a gate and time every lap — including go-kart nights.",
+    sections: [
+      {
+        title: "Standard — open world",
+        body: "No finish line. Start tracking and ride. Built for touring days, city loops, and any session where the destination is optional.",
+        bullets: [
+          "Live map, distance, and top speed",
+          "Background GPS while the ride is active",
+          "Save the recap with notes and photos",
+        ],
+      },
+      {
+        title: "Sprint — race to a finish",
+        body: "Drop a finish pin and go. Point-to-point timing for canyon blasts, street challenges, and racing your friends to the same spot on a real map.",
+        bullets: [
+          "Pick a finish on the map",
+          "Race the clock to cross it",
+          "Compare finish time and top speed",
+        ],
+      },
+      {
+        title: "Circuit — draw a gate, time laps",
+        body: "Sketch a start/finish line and INAZU counts crossings. Perfect for go-karting, track days, parking-lot loops, and any closed circuit you can run again and again.",
+        bullets: [
+          "Draw the gate once, reuse it",
+          "Lap times and consistency",
+          "Works with crew group rides too",
+        ],
+      },
+    ],
+    relatedSlugs: ["crews", "ride-tracking", "share-rides"],
+  },
+  crews: {
+    slug: "crews",
+    eyebrow: "Crews",
+    title: "Crews, Group Rides & Shared Leaderboards",
+    description:
+      "Create INAZU crews, invite friends with a link, post Standard / Sprint / Circuit group rides, RSVP, race, then share memories and a board that matches the mode.",
+    keywords: [
+      "inazu crews",
+      "group ride app",
+      "crew ride tracker",
+      "group motorcycle ride",
+      "go kart group timing",
+      "ride leaderboard app",
+      "crew invite link",
+    ],
+    intro:
+      "Crews are the social layer on top of ride modes. Invite with a link, post the night, attach sessions, fill a memory wall, and climb a leaderboard that only that group ride cares about.",
+    sections: [
+      {
+        title: "Invite your people",
+        body: "Send an invite link from the app. Friends tap it on their phone and open straight into your crew — no hunting through menus.",
+        bullets: [
+          "Public or private crews",
+          "Invite links that open the app",
+          "Roles for who can post rides",
+        ],
+      },
+      {
+        title: "Group rides in every mode",
+        body: "Post open-world, sprint, or circuit sessions with meetup windows and places. Riders RSVP, then start from the group ride so their session attaches to the night.",
+      },
+      {
+        title: "Memories and a mode-aware board",
+        body: "After the session, photos live on the group ride memory wall. The leaderboard uses the metric that fits the mode — distance, top speed, or total time — so a circuit night is not ranked like a touring day.",
+      },
+    ],
+    relatedSlugs: ["ride-modes", "share-rides", "rider-profile"],
   },
 };
 
-export const landingPageSlugs = Object.keys(landingPages);
+/** `/crews` is served by `app/crews/page.tsx` (join deep link lives under the same segment). */
+export const landingPageSlugs = Object.keys(landingPages).filter((slug) => slug !== "crews");
 
 export function getLandingPage(slug: string): LandingPage | undefined {
   return landingPages[slug];
