@@ -1,6 +1,5 @@
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { androidBetaPagePath, appStoreUrl, siteTagline } from "@/lib/site-config";
+import { appStoreUrl, playStoreUrl, siteTagline } from "@/lib/site-config";
 import { HOME_HERO_IMAGE } from "@/lib/home-images";
 import { HomeImage } from "./home-image";
 
@@ -19,17 +18,17 @@ export function HomeHero() {
               <span className="text-(--accent)"> Keep the crew.</span>
             </h1>
             <p className="mt-5 max-w-md text-base leading-7 text-(--text-muted)">
-              GPS rides with Standard, Sprint, and Circuit modes — plus crews, group rides, and
-              leaderboards for the people you actually ride with.
+              Track any ride on a bike or in a car. Race to a finish pin, time laps on a gate you
+              draw, then see who won on your crew&apos;s leaderboard.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
                 Download on the App Store
                 <ArrowRight className="h-4 w-4" />
               </a>
-              <Link href={androidBetaPagePath} className="btn-ghost">
-                Join Android beta
-              </Link>
+              <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+                Get it on Google Play
+              </a>
             </div>
           </div>
 

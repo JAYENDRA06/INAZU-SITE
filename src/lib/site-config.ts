@@ -7,7 +7,7 @@ export const siteName = "INAZU";
 export const siteTagline = "Your ride companion";
 
 export const defaultDescription =
-  "INAZU is the ride companion for bike and car enthusiasts — GPS tracking, Standard / Sprint / Circuit modes, crews, group rides, leaderboards, garage, and memories.";
+  "INAZU is a free GPS ride tracker for motorcycles, bicycles, and cars on iPhone and Android. Time sprints and laps, ride with your crew, and climb leaderboards.";
 
 export const contactEmail = "hello@inazu.app";
 
@@ -15,18 +15,9 @@ export const supportEmail = "support@inazu.app";
 
 export const appStoreUrl = "https://apps.apple.com/us/app/inazu/id6775971770";
 
-/** Update when the Play Store listing is live. */
 export const playStoreUrl =
   process.env.NEXT_PUBLIC_PLAY_STORE_URL ??
   "https://play.google.com/store/apps/details?id=com.jayendra.inazu";
-
-/** Closed Android beta (Play Console testing track). */
-export const androidBetaGroupUrl = "https://groups.google.com/g/inazu-testers";
-
-export const androidBetaTestingUrl =
-  "https://play.google.com/apps/testing/com.jayendra.inazu";
-
-export const androidBetaPagePath = "/android-beta";
 
 export const authApiUrl =
   process.env.NEXT_PUBLIC_AUTH_API_URL?.replace(/\/$/, "") ??
@@ -47,6 +38,11 @@ export const keywords = [
   "inazu app",
   "inazu ride tracker",
   "inazu app store",
+  "inazu android",
+  "inazu play store",
+  "motorcycle ride tracker android",
+  "gps lap timer app",
+  "bike ride tracker app india",
   "inazu motorcycle",
   "inazu garage",
   "ride tracking app",
@@ -63,7 +59,7 @@ export const keywords = [
   "bike and car tracker",
   "track rides iphone",
   "gps ride tracker iphone free",
-  "background gps tracking active ride",
+  "gps ride tracker android free",
   "weekly ride progress",
   "garage stats tracker",
   "follow riders app",
@@ -97,7 +93,6 @@ export const publicRoutes = [
   { path: "/crews", changeFrequency: "monthly" as const, priority: 0.85 },
   { path: "/about", changeFrequency: "monthly" as const, priority: 0.7 },
   { path: "/delete-account", changeFrequency: "monthly" as const, priority: 0.5 },
-  { path: "/android-beta", changeFrequency: "weekly" as const, priority: 0.85 },
   { path: "/support", changeFrequency: "monthly" as const, priority: 0.6 },
   { path: "/privacy", changeFrequency: "monthly" as const, priority: 0.4 },
   { path: "/terms", changeFrequency: "monthly" as const, priority: 0.4 },

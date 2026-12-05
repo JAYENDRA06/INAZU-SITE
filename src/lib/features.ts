@@ -31,57 +31,57 @@ export const liveFeatures: LiveFeature[] = [
     icon: Flag,
     title: "Standard, Sprint & Circuit",
     description:
-      "Free roam, race to a finish, or draw a gate and time every lap — same GPS core, three different games.",
+      "Ride anywhere, race the clock to a finish pin, or draw a gate and time every lap.",
   },
   {
     key: "crews",
     icon: UsersRound,
     title: "Crews & group rides",
     description:
-      "Build a circle, post open-world / sprint / circuit rides, RSVP, then stack memories and a crew board.",
+      "Invite your people, post a ride in any mode, RSVP, then share photos and a leaderboard for it.",
   },
   {
     key: "leaderboards",
     icon: Trophy,
-    title: "Leaderboards that mean something",
+    title: "Leaderboards",
     description:
-      "Global and following boards by distance or top speed — plus per-group-ride boards for the mode you actually ran.",
+      "Global and following boards by distance, top speed, ride count, or moving time. Every group ride gets its own.",
   },
   {
     key: "gps-tracking",
     icon: Signal,
-    title: "GPS that stays with you",
-    description: "Live map, speed, distance, and background tracking while a ride is active.",
+    title: "Live GPS tracking",
+    description: "Live map, speed, and distance. Keeps recording when you lock your phone.",
   },
   {
     key: "garage",
     icon: Wrench,
     title: "Garage",
-    description: "Bikes and cars on your profile — pick the right machine before you start.",
+    description: "Add your bikes and cars, then pick one before each ride.",
   },
   {
     key: "memories",
     icon: Images,
     title: "Memories",
-    description: "Photos on activities and shared crew albums after the session.",
+    description: "Add photos to your rides. Group rides get a shared album.",
   },
   {
     key: "sharing",
     icon: Share2,
     title: "Share the session",
-    description: "Profile links, ride cards, WhatsApp, and Instagram Stories.",
+    description: "Ride cards for Instagram Stories and WhatsApp, plus profile and ride links.",
   },
   {
     key: "places",
     icon: MapPinned,
-    title: "Routes you can reopen",
-    description: "Saved recaps with path, stats, and notes — not a throwaway ping.",
+    title: "Ride history",
+    description: "Every ride saved with its route, stats, speed chart, and notes.",
   },
   {
     key: "stats",
     icon: Gauge,
     title: "Weekly & all-time stats",
-    description: "Distance, time, and the rides that actually stuck.",
+    description: "Weekly charts, a monthly calendar, and your all-time bests.",
   },
 ];
 
@@ -90,7 +90,7 @@ export const plannedFeatures: PlannedFeature[] = [
     key: "feed",
     icon: Share2,
     title: "Follower feed",
-    description: "A quieter stream of rides from people you actually follow.",
+    description: "Rides from the people you follow, in one place.",
   },
 ];
 
@@ -109,21 +109,21 @@ export const rideModeStories: RideModeStory[] = [
     id: "free",
     label: "Standard",
     hook: "No destination. Just the road.",
-    body: "Open the map and ride. Great for touring, commuting, or that night loop when you don’t want a finish line telling you what to do.",
+    body: "Open the map and ride. For touring, commuting, or a night loop with no finish line.",
     metric: "Distance & top speed",
   },
   {
     id: "sprint",
     label: "Sprint",
     hook: "Pick a finish. Race the clock.",
-    body: "Drop a finish pin and go. Built for street sprints, canyon blasts, and racing your friends to the same point on a real map.",
+    body: "Drop a finish pin and go. The clock stops when you get there, so friends can race the same route.",
     metric: "Finish time & top speed",
   },
   {
     id: "lap",
     label: "Circuit",
     hook: "Draw a gate. Time every lap.",
-    body: "Sketch a start/finish line on the map and INAZU counts crossings. Perfect for go-karts, track days, parking-lot loops, and any closed circuit you can ride again and again.",
-    metric: "Lap time & consistency",
+    body: "Draw a start/finish line on the map and INAZU times each lap. For go-karts, track days, and any loop you run on repeat.",
+    metric: "Lap times",
   },
 ];

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { AppStoreCta, ContentPageShell, FaqList } from "@/components/content-page";
+import { DownloadCta, ContentPageShell, FaqList } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
@@ -14,13 +14,13 @@ import { breadcrumbJsonLd, faqPageJsonLd, webPageJsonLd } from "@/lib/structured
 export const metadata: Metadata = buildPageMetadata({
   title: "FAQ",
   description:
-    "Answers about INAZU: GPS ride tracking, garage, saved recaps, privacy, background tracking, profiles, and how to get help. Free on the App Store for iPhone.",
+    "Answers about INAZU: GPS ride tracking, ride modes, crews, leaderboards, privacy, and getting help. Free on iPhone and Android.",
   path: "/faq",
   keywords: [
     "inazu faq",
     "inazu help",
     "does inazu track location when not riding",
-    "inazu background tracking",
+    "inazu android",
     "inazu garage",
     "inazu privacy",
     "how to use inazu app",
@@ -60,11 +60,11 @@ export default function FaqPage() {
         <SectionHeading
           eyebrow="FAQ"
           title="Questions about INAZU"
-          description="GPS ride tracking, garage, saved recaps, privacy, and what's coming next—answered in one place."
+          description="Ride tracking, modes, crews, privacy, and your account. If your question isn't here, email us."
           titleAs="h1"
         />
 
-        <AppStoreCta className="mt-8" />
+        <DownloadCta className="mt-8" />
         <FaqList items={faqItems} />
 
         <section className="mt-12 border-t border-(--border-soft) pt-8">

@@ -48,9 +48,9 @@ export function HomeLeaderboardPreview() {
             Rivalries you can feel
           </h2>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-(--text-muted) sm:text-base">
-            Global and following boards for the long game. Inside a group ride, the board switches to
-            the metric that matches the mode — distance, top speed, or total time — so a circuit night
-            doesn’t get ranked like a touring day.
+            Rank yourself against everyone, or just the people you follow, by distance, top speed,
+            ride count, or moving time. Every group ride also gets its own board, so you know who
+            won that night.
           </p>
         </div>
 

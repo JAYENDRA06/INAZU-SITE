@@ -7,7 +7,7 @@ import { RideDemoVideo } from "./ride-demo-video";
 const sessionPoints = [
   { icon: Radio, label: "Live map", detail: "Route updates as you move" },
   { icon: Pause, label: "Pause & resume", detail: "Stop without ending the session" },
-  { icon: Clock, label: "Background GPS", detail: "Keeps recording when screen is off" },
+  { icon: Clock, label: "Screen-off recording", detail: "Lock your phone, the ride keeps going" },
 ];
 
 export function HomeRidePanel() {
@@ -36,7 +36,7 @@ export function HomeRidePanel() {
               The ride screen
             </h2>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-(--text-muted)">
-              Map, stats, and controls on one screen — exactly what you see in the app.
+              Map, stats, and controls on one screen. This is the real app.
             </p>
 
             <ul className="mt-8 space-y-3">

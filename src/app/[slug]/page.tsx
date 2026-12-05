@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { AppStoreCta, ContentPageShell, RelatedPages } from "@/components/content-page";
+import { DownloadCta, ContentPageShell, RelatedPages } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
@@ -74,7 +74,7 @@ export default async function LandingPage({ params }: PageProps) {
           titleAs="h1"
         />
 
-        <AppStoreCta className="mt-8" />
+        <DownloadCta className="mt-8" />
 
         <div className="mt-12 space-y-8">
           {page.sections.map((section) => (
@@ -95,9 +95,9 @@ export default async function LandingPage({ params }: PageProps) {
         <section className="mt-12 surface-card rounded-3xl p-6 sm:p-8">
           <h2 className="font-display text-xl font-bold text-(--text-strong)">Download INAZU</h2>
           <p className="mt-3 leading-7 text-(--text-muted)">
-            Free on the App Store for iPhone. Start tracking rides, saving recaps, and building your garage today.
+            Free on iPhone and Android. Track your rides, save recaps, and build your garage.
           </p>
-          <AppStoreCta className="mt-6" />
+          <DownloadCta className="mt-6" />
         </section>
 
         <RelatedPages links={relatedLinks} />

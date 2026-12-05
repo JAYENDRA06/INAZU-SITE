@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { AppStoreCta, ContentPageShell } from "@/components/content-page";
+import { DownloadCta, ContentPageShell } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
@@ -11,7 +11,7 @@ import { contactEmail, siteName } from "@/lib/site-config";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/structured-data";
 
 const description =
-  "INAZU is a ride companion for bike and car enthusiasts — GPS tracking, Standard / Sprint / Circuit modes, crews, group rides, and leaderboards built for real roads.";
+  "Why INAZU exists: a GPS ride tracker for bikes and cars, with race modes, crews, and leaderboards. Free on iPhone and Android.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "About",
@@ -30,19 +30,19 @@ export const metadata: Metadata = buildPageMetadata({
 const chapters = [
   {
     title: "Built for people who actually ride",
-    body: "INAZU started as a personal itch: most ride apps felt like fitness counters. Fine for calories. Less fine when you care about the night with your friends, a go-kart session, or racing to the same finish on a real map.",
+    body: "Most ride apps are fitness trackers. They count calories and training load. INAZU is for the other side of riding: a night out with friends, a go-kart session, racing to the same spot on the map.",
   },
   {
     title: "Modes that feel like games",
-    body: "Standard is open-world tracking when you just want the road. Sprint drops a finish and turns the map into a race. Circuit lets you draw a gate and time every lap — the same idea that makes go-kart nights and track days addictive.",
+    body: "Standard records any ride. Sprint puts a finish pin on the map and times you to it. Circuit times every lap through a gate you draw, which is what makes go-kart nights and track days fun.",
   },
   {
     title: "Crews keep it personal",
-    body: "Invite your circle, post a group ride, ride together, then keep the photos and the board for that night. Rivalries stay with the people you actually show up with — not a faceless global list.",
+    body: "Invite your friends, post a group ride, ride together, then keep the photos and the leaderboard from that night. The rivalry stays with people you know.",
   },
   {
     title: "What we believe",
-    body: "GPS should stay honest. Modes should be easy to understand. Sharing should be optional. And the product should feel like it was made by someone who rides — because it was.",
+    body: "Location is used only while you ride. Modes should make sense without a manual. Nothing is shared unless you share it. And it is made by someone who rides.",
   },
 ];
 
@@ -69,12 +69,12 @@ export default function AboutPage() {
       <ContentPageShell>
         <SectionHeading
           eyebrow="About"
-          title="A ride companion for real asphalt"
-          description="INAZU is GPS ride tracking with modes, crews, and boards — made for bikes, cars, and the nights you want to remember."
+          title="Built by a rider, for riders"
+          description="INAZU is a GPS ride tracker for bikes and cars, with race modes, crews, and leaderboards."
           titleAs="h1"
         />
 
-        <AppStoreCta className="mt-8" />
+        <DownloadCta className="mt-8" />
 
         <div className="mt-12 space-y-8">
           {chapters.map((chapter) => (

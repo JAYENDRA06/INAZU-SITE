@@ -4,6 +4,16 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    // Android left closed testing; keep old beta links working.
+    return [
+      {
+        source: "/android-beta",
+        destination: "https://play.google.com/store/apps/details?id=com.jayendra.inazu",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {

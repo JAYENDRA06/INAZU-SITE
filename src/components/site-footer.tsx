@@ -1,12 +1,11 @@
 import Image from "next/image";
 
-import { androidBetaPagePath, appStoreUrl } from "@/lib/site-config";
+import { appStoreUrl, playStoreUrl } from "@/lib/site-config";
 
 const footerLinks = [
   { label: "About", href: "/about" },
   { label: "Features", href: "/#features" },
   { label: "FAQ", href: "/faq" },
-  { label: "Android beta", href: androidBetaPagePath },
   { label: "Support", href: "/support" },
   { label: "Privacy", href: "/privacy" },
   { label: "Delete account", href: "/delete-account" },
@@ -15,6 +14,8 @@ const footerLinks = [
 
 const guideLinks = [
   { label: "Ride tracking", href: "/ride-tracking" },
+  { label: "Ride modes", href: "/ride-modes" },
+  { label: "Crews", href: "/crews" },
   { label: "Share rides", href: "/share-rides" },
   { label: "Ride memories", href: "/ride-memories" },
   { label: "Rider profile", href: "/rider-profile" },
@@ -38,7 +39,7 @@ export function SiteFooter() {
           <div>
             <p className="font-display text-lg font-bold text-(--text-strong)">INAZU</p>
             <p className="mt-2 max-w-xs text-sm leading-6 text-(--text-muted)">
-              For bike and car enthusiasts.
+              GPS ride tracking for bikes and cars. Free on iPhone and Android.
             </p>
           </div>
         </div>
@@ -62,6 +63,14 @@ export function SiteFooter() {
               className="text-sm font-semibold text-(--accent) transition hover:text-(--accent-strong)"
             >
               App Store
+            </a>
+            <a
+              href={playStoreUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm font-semibold text-(--accent) transition hover:text-(--accent-strong)"
+            >
+              Google Play
             </a>
           </nav>
 

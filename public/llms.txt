@@ -1,22 +1,28 @@
 # INAZU (https://www.inazu.app)
 
-> Your ride companion for bikes and cars.
+> Free GPS ride tracker for motorcycles, bicycles, and cars. iPhone and Android.
 
 ## About
 
-INAZU helps riders and drivers record GPS sessions in Standard, Sprint, and Circuit modes, join crews and group rides, climb leaderboards, save ride recaps and memories, manage a garage of bikes and cars, and share rides and profiles. Available on the App Store for iPhone; Android beta available.
+INAZU records rides with GPS in three modes (Standard, Sprint, Circuit), lets riders form crews and post group rides, and ranks them on leaderboards. Riders keep a garage of their bikes and cars, save ride recaps with photos, and share ride cards to Instagram Stories and WhatsApp. Free on the App Store (iOS 15.1+) and Google Play (Android 7.0+).
 
 Story: https://www.inazu.app/about
 
 ## Ride modes
 
-- Standard: free roam GPS tracking
-- Sprint: drop a finish pin and race the clock
-- Circuit: draw a start/finish gate and time every lap (go-karts, track days, loops)
+- Standard: record any ride, no finish line
+- Sprint: drop a finish pin and race the clock to it
+- Circuit: draw a start/finish gate on the map and time every lap (go-karts, track days, loops)
 
 ## Crews
 
-Create a crew, send an invite link, post group rides, ride together, then keep photos and a leaderboard for that night.
+Create a crew, share an invite link, post a group ride in any mode, and RSVP. After the ride, the group gets a shared photo album and a leaderboard for that ride.
+
+## Leaderboards
+
+Global and following boards ranked by distance, top speed, ride count, or moving time. Each group ride has its own board (distance, top speed, or total time).
+
+## Links
 
 - Public profile: https://www.inazu.app/u/{username}
 - Shared activity: https://www.inazu.app/a/{rideId}
@@ -24,7 +30,7 @@ Create a crew, send an invite link, post group rides, ride together, then keep p
 ## Download
 
 - App Store: https://apps.apple.com/us/app/inazu/id6775971770
-- Android beta: https://www.inazu.app/android-beta
+- Google Play: https://play.google.com/store/apps/details?id=com.jayendra.inazu
 
 ## Key pages
 
@@ -38,7 +44,7 @@ Create a crew, send an invite link, post group rides, ride together, then keep p
 - Privacy: https://www.inazu.app/privacy
 - Terms: https://www.inazu.app/terms
 
-## Guides (SEO landing pages)
+## Guides
 
 - GPS ride tracking: https://www.inazu.app/ride-tracking
 - Motorcycle ride tracker: https://www.inazu.app/motorcycle-ride-tracker

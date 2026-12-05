@@ -10,8 +10,8 @@ export function HomeCrews() {
             </h2>
             <p className="mt-4 max-w-lg text-sm leading-relaxed text-(--text-muted) sm:text-base">
               Build a crew, invite your people, and post group rides in Standard, Sprint, or Circuit.
-              Everyone RSVPs, rides together, then shares photos and a leaderboard for that night —
-              not some random global list.
+              Everyone RSVPs and rides together. Afterwards the ride gets its own photo album and
+              leaderboard.
             </p>
           </div>
 

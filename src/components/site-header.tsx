@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/theme-toggle";
-import { androidBetaPagePath, appStoreUrl, siteTagline } from "@/lib/site-config";
+import { siteTagline } from "@/lib/site-config";
 
 const links = [
   { href: "/#modes", label: "Modes" },
@@ -13,7 +13,7 @@ const links = [
   { href: "/#leaderboards", label: "Boards" },
   { href: "/#features", label: "Features" },
   { href: "/about", label: "About" },
-  { href: androidBetaPagePath, label: "Android beta" },
+  { href: "/faq", label: "FAQ" },
 ];
 
 export function SiteHeader() {
@@ -89,14 +89,9 @@ export function SiteHeader() {
         <div className="flex items-center gap-2">
           <ThemeToggle />
           <div className="hidden md:block">
-            <a
-              href={appStoreUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary px-4 py-2 text-sm"
-            >
+            <Link href="/#download" className="btn-primary px-4 py-2 text-sm">
               Get the app
-            </a>
+            </Link>
           </div>
           <button
             type="button"
@@ -123,15 +118,9 @@ export function SiteHeader() {
                 {link.label}
               </Link>
             ))}
-            <a
-              href={appStoreUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setIsOpen(false)}
-              className="btn-primary mt-2"
-            >
+            <Link href="/#download" onClick={() => setIsOpen(false)} className="btn-primary mt-2">
               Get the app
-            </a>
+            </Link>
           </div>
         </div>
       ) : null}

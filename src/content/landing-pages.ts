@@ -19,12 +19,13 @@ export const landingPages: Record<string, LandingPage> = {
   "motorcycle-ride-tracker": {
     slug: "motorcycle-ride-tracker",
     eyebrow: "For riders",
-    title: "Motorcycle Ride Tracker for iPhone",
+    title: "Motorcycle Ride Tracker for iPhone & Android",
     description:
-      "Track motorcycle rides on iPhone with INAZU. GPS route on the map, live speed and distance, saved recaps, and a garage for your bikes. Free on the App Store.",
+      "Free motorcycle ride tracker for iPhone and Android. Live GPS route, speed, and distance, sprint and lap timing, ride recaps, and a garage for your bikes.",
     keywords: [
       "motorcycle ride tracker",
       "motorcycle ride tracker iphone",
+      "motorcycle ride tracker android",
       "track motorcycle rides",
       "inazu motorcycle",
       "gps motorcycle tracker",
@@ -32,25 +33,25 @@ export const landingPages: Record<string, LandingPage> = {
       "motorbike ride tracker app",
     ],
     intro:
-      "INAZU is built for motorcycle enthusiasts who want a clean ride log—not clutter. Record every session with GPS, review your route and stats after you save, and keep your bikes organized in one garage.",
+      "INAZU records every motorcycle ride with GPS: where you went, how fast, and for how long. Save the ride, look back at the route later, and keep all your bikes in one garage.",
     sections: [
       {
         title: "Live tracking on the road",
-        body: "Start from the Ride tab, pick your bike, and ride. INAZU shows your route on the map with live distance, speed, and duration. Background tracking keeps the session going when your screen is off—during an active ride only.",
+        body: "Open the Ride tab, pick your bike, and go. The map draws your route as you ride, with live distance, speed, and time. Lock your phone and it keeps recording.",
         bullets: [
           "GPS route on the map while you ride",
           "Live distance, speed, and elapsed time",
           "Pause, resume, finish, and save with notes",
-          "Emergency contacts quick access while riding",
+          "One-tap emergency contacts while riding",
         ],
       },
       {
-        title: "Recaps worth reopening",
-        body: "Every saved ride includes your full path, session stats, a speed vs distance chart, and any notes you added. Keep touring days for you — race nights belong on Sprint, Circuit, and crew boards when you want the rivalry.",
+        title: "Every ride saved",
+        body: "Each saved ride keeps your full route, stats, a speed chart, and your notes. Want to race? Use Sprint for point-to-point runs, Circuit for laps, or post a group ride for your crew.",
       },
       {
         title: "Your garage, your bikes",
-        body: "Add each motorcycle to your profile garage and choose the right bike before every session. Vehicle-linked stats update when you save so your profile reflects the rides that matter to you.",
+        body: "Add each motorcycle to your garage and pick one before you ride. Every ride is saved against the bike you used.",
       },
     ],
     relatedSlugs: ["bike-ride-tracker", "ride-tracking", "vehicle-garage"],
@@ -58,12 +59,13 @@ export const landingPages: Record<string, LandingPage> = {
   "car-trip-tracker": {
     slug: "car-trip-tracker",
     eyebrow: "For drivers",
-    title: "Car Trip Tracker for iPhone",
+    title: "Car Trip Tracker for iPhone & Android",
     description:
-      "Log car trips with INAZU on iPhone. GPS tracking, live stats, saved route recaps, and a garage for your cars. Free ride companion for enthusiasts.",
+      "Free car trip tracker for iPhone and Android. Log drives with GPS, see your route and top speed, time laps on track days, and keep your cars in a garage.",
     keywords: [
       "car trip tracker",
       "car trip tracker iphone",
+      "car trip tracker android",
       "drive tracker app",
       "inazu car tracker",
       "gps car trip logger",
@@ -71,25 +73,25 @@ export const landingPages: Record<string, LandingPage> = {
       "vehicle trip recorder iphone",
     ],
     intro:
-      "Whether you are logging a scenic drive, a regular commute, or a weekend run, INAZU gives car enthusiasts the same focused tracking experience as riders—GPS sessions, saved recaps, and a garage that stays in sync.",
+      "Log a scenic drive, a daily commute, or a weekend run. INAZU records the route with GPS, saves a recap, and keeps your cars next to your bikes in one garage.",
     sections: [
       {
         title: "Track every drive with GPS",
         body: "Pick a car from your garage and start a session from the Ride tab. INAZU records your route and shows live distance, speed, and duration on the map.",
         bullets: [
           "Full route visible during the session",
-          "Background tracking during an active drive",
+          "Keeps recording with the screen off",
           "Save with a title and notes when you finish",
           "Weekly distance and progress stats",
         ],
       },
       {
         title: "Trip history you can review",
-        body: "Saved drives include route details, max speed, distance, movement time, and a speed vs distance chart. Edit or delete your own activities anytime.",
+        body: "Saved drives keep the route, top speed, distance, moving time, and a speed chart. Edit or delete them any time.",
       },
       {
         title: "One profile for bikes and cars",
-        body: "INAZU is a home for enthusiasts on two wheels and four. Keep cars and bikes in the same garage and track whichever you are taking out today.",
+        body: "Keep cars and bikes in the same garage and track whichever one you take out today.",
       },
     ],
     relatedSlugs: ["motorcycle-ride-tracker", "ride-tracking", "vehicle-garage"],
@@ -97,12 +99,13 @@ export const landingPages: Record<string, LandingPage> = {
   "bike-ride-tracker": {
     slug: "bike-ride-tracker",
     eyebrow: "For cyclists",
-    title: "Bike Ride Tracker for iPhone",
+    title: "Bike Ride Tracker for iPhone & Android",
     description:
-      "Track bicycle rides with INAZU on iPhone. GPS route recording, live stats, saved recaps, and weekly progress. Free app for bike enthusiasts.",
+      "Free bicycle ride tracker for iPhone and Android. Record rides with GPS, see live speed and distance, save recaps, and track weekly progress.",
     keywords: [
       "bike ride tracker",
       "bike ride tracker iphone",
+      "bike ride tracker android",
       "cycling tracker app",
       "inazu cycling",
       "bicycle ride logger",
@@ -110,11 +113,11 @@ export const landingPages: Record<string, LandingPage> = {
       "cycle ride tracking app",
     ],
     intro:
-      "INAZU helps cyclists record every ride with GPS, follow live stats on the map, and save clean recaps when the session is done—without the noise of a generic fitness app.",
+      "INAZU records your bike rides with GPS and shows speed and distance live on the map. No calorie counters or training plans. Just your rides.",
     sections: [
       {
         title: "Start riding, start tracking",
-        body: "Choose your bike from the garage and tap start. INAZU records your GPS path and updates distance, speed, and duration in real time on the map.",
+        body: "Pick your bike from the garage and tap start. Distance, speed, and time update on the map as you ride.",
         bullets: [
           "Works for road, gravel, and city loops",
           "Live route and stats during the session",
@@ -124,11 +127,11 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Progress over time",
-        body: "Weekly and monthly views show your distance and activity momentum. Whether you ride for memories or to push pace, your history stays organized in one place.",
+        body: "Weekly charts and a monthly calendar show how much you have ridden. Every ride stays in your history.",
       },
       {
         title: "Connect with other riders",
-        body: "Public profiles, follow other riders, and search for users. Prefer privacy? Hide your stats and activities with a private profile option.",
+        body: "Search for riders, follow them, and compare on the leaderboards. Want privacy? Make your profile private.",
       },
     ],
     relatedSlugs: ["motorcycle-ride-tracker", "ride-tracking", "vehicle-garage"],
@@ -136,12 +139,13 @@ export const landingPages: Record<string, LandingPage> = {
   "ride-tracking": {
     slug: "ride-tracking",
     eyebrow: "Core feature",
-    title: "GPS Ride Tracking App for iPhone",
+    title: "GPS Ride Tracking App for iPhone & Android",
     description:
-      "INAZU is a GPS ride tracking app for bikes and cars on iPhone. Live stats, route on the map, background recording during active rides, and saved session recaps.",
+      "INAZU is a free GPS ride tracker for bikes and cars on iPhone and Android. Live route and speed, screen-off recording, saved recaps, and three ride modes.",
     keywords: [
       "gps ride tracker",
       "ride tracking app iphone",
+      "ride tracking app android",
       "inazu ride tracker",
       "inazu app",
       "track rides iphone",
@@ -149,25 +153,25 @@ export const landingPages: Record<string, LandingPage> = {
       "ride recorder app",
     ],
     intro:
-      "Ride tracking is the foundation of INAZU. Start a session, see your route and stats live on the map, and save a full recap when you are done—built for bike and car enthusiasts who want reliability first.",
+      "Start a ride, watch your route and stats update on the map, and save a recap when you stop. Everything else in INAZU is built on this.",
     sections: [
       {
         title: "How ride tracking works",
-        body: "Open the Ride tab, select a vehicle from your garage, and go. INAZU uses GPS during the active session to record your path and surface live distance, speed, and duration.",
+        body: "Open the Ride tab, pick a vehicle, and go. INAZU uses GPS only while the ride is running, recording your path with live distance, speed, and time.",
         bullets: [
           "Route on the map while the session is active",
           "Pause and resume without losing the ride",
-          "Background tracking when your screen is off",
+          "Keeps recording with the screen off",
           "No location tracking outside an active ride",
         ],
       },
       {
         title: "What you get when you save",
-        body: "Finished rides become saved recaps with your path, stats, speed vs distance chart, and notes. Garage and profile totals update automatically on save.",
+        body: "You get a recap with your route, stats, a speed chart, and notes. Profile and garage totals update on save.",
       },
       {
-        title: "Available now on the App Store",
-        body: "INAZU is free for iPhone and requires iOS 15.1 or later. Download today and start with focused ride tracking—more social and group features are on the way.",
+        title: "Free on iPhone and Android",
+        body: "INAZU is free on the App Store (iOS 15.1+) and Google Play (Android 7.0+). Crews, group rides, and leaderboards are included.",
       },
     ],
     relatedSlugs: ["motorcycle-ride-tracker", "car-trip-tracker", "bike-ride-tracker"],
@@ -192,7 +196,7 @@ export const landingPages: Record<string, LandingPage> = {
     sections: [
       {
         title: "Add bikes and cars to your profile",
-        body: "Build a garage that reflects how you actually ride—sport bikes, daily drivers, bicycles, weekend cars, or all of the above. Each vehicle stays linked to the sessions you record with it.",
+        body: "Sport bikes, commuters, bicycles, weekend cars: add whatever you ride. Each ride is saved against the vehicle you used.",
         bullets: [
           "Add multiple bikes and cars",
           "Choose a vehicle before each ride",
@@ -202,11 +206,11 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Garage-linked stats",
-        body: "When you finish and save a ride, vehicle and profile totals update. Review weekly distance and progress across your riding history without manual spreadsheets.",
+        body: "Save a ride and your vehicle and profile totals update. No spreadsheets.",
       },
       {
         title: "Built for enthusiasts",
-        body: "INAZU treats your garage as part of your identity as a rider or driver—not an afterthought. Show your fleet on your public profile and share rides or your profile link straight from the app.",
+        body: "Your garage shows on your public profile, so other riders can see what you ride.",
       },
     ],
     relatedSlugs: ["ride-tracking", "rider-profile", "share-rides"],
@@ -214,9 +218,9 @@ export const landingPages: Record<string, LandingPage> = {
   "share-rides": {
     slug: "share-rides",
     eyebrow: "Sharing",
-    title: "Share Rides & Activity Cards on iPhone",
+    title: "Share Ride Cards to Instagram & WhatsApp",
     description:
-      "Share motorcycle and car rides from INAZU on iPhone. Activity cards, links, WhatsApp, and Stories—built for bike and car enthusiasts who want to show their sessions.",
+      "Turn a motorcycle, bike, or car ride into a share card with your route and stats. Post it to Instagram Stories, send it on WhatsApp, or share a link.",
     keywords: [
       "share motorcycle ride",
       "share ride stats",
@@ -227,11 +231,11 @@ export const landingPages: Record<string, LandingPage> = {
       "motorcycle ride card share",
     ],
     intro:
-      "Finished a ride worth talking about? INAZU lets you share saved sessions as clean activity cards—route, stats, and your vehicle—without screenshots or extra editing.",
+      "Every saved ride can become a share card with your route, stats, and vehicle. No screenshots or cropping.",
     sections: [
       {
         title: "Share from any saved ride",
-        body: "Open a saved recap and share it as a card or link. INAZU formats your session stats and route so friends see what mattered on that ride—not a cluttered export.",
+        body: "Open a saved ride, pick a card, and send it. Friends who tap the link can open the ride in the app or in a browser.",
         bullets: [
           "Share cards from saved ride recaps",
           "Copy a link to open in the app or browser",
@@ -241,11 +245,11 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Profile links too",
-        body: "Share your INAZU profile so others can see your garage, stats, and public activity. One link from the app—no separate social account required.",
+        body: "Share your INAZU profile link so others can see your garage, stats, and public rides.",
       },
       {
         title: "You stay in control",
-        body: "Sharing is always optional. Use a private profile to hide stats and activities, or keep things public when you want other riders to find you.",
+        body: "Nothing is shared unless you share it. Make your profile private to hide your stats and rides.",
       },
     ],
     relatedSlugs: ["rider-profile", "ride-tracking", "motorcycle-ride-tracker"],
@@ -255,7 +259,7 @@ export const landingPages: Record<string, LandingPage> = {
     eyebrow: "Memories",
     title: "Ride Memories & Photos for Bikes & Cars",
     description:
-      "Add photos to rides and your INAZU profile on iPhone. Save ride memories alongside GPS recaps—built for motorcycle, car, and bike enthusiasts.",
+      "Add photos to your rides and group rides in INAZU. The pictures stay with the GPS route they came from.",
     keywords: [
       "ride memories app",
       "motorcycle ride photos",
@@ -266,11 +270,11 @@ export const landingPages: Record<string, LandingPage> = {
       "gps ride photos iphone",
     ],
     intro:
-      "Stats tell part of the story. INAZU Memories lets you attach photos to rides and your profile so every session can carry the moments that made it worth saving.",
+      "Numbers only tell you so much. Add photos to a ride and they stay with its route and stats.",
     sections: [
       {
         title: "Photos on your rides",
-        body: "Add images to saved ride recaps and build a visual history alongside your GPS path and stats. Great for scenic loops, group rides, and trips you want to reopen later.",
+        body: "Attach photos to any saved ride. They show up next to the route and stats when you open it later.",
         bullets: [
           "Attach photos to saved ride recaps",
           "Keep memories tied to the right session",
@@ -280,11 +284,11 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Memories on your profile",
-        body: "Your profile can show more than numbers. Add photos that represent how you ride—your garage, your crew, or the roads you keep coming back to.",
+        body: "Photos from your rides collect on your profile, so people see where you have been, not just how far.",
       },
       {
-        title: "Part of your ride companion",
-        body: "Memories sit alongside GPS tracking, saved recaps, and your garage in one INAZU profile. Track the ride, save the recap, add the photo—without switching apps.",
+        title: "Group ride albums",
+        body: "After a crew ride, everyone can add their photos to one shared album for that ride.",
       },
     ],
     relatedSlugs: ["share-rides", "ride-tracking", "vehicle-garage"],
@@ -292,9 +296,9 @@ export const landingPages: Record<string, LandingPage> = {
   "rider-profile": {
     slug: "rider-profile",
     eyebrow: "Profile",
-    title: "Rider Profile for Bikes & Cars on iPhone",
+    title: "Rider Profile for Bikes & Cars",
     description:
-      "Build a public rider or driver profile on INAZU for iPhone. Garage, stats, memories, activity history, and a shareable profile link for bike and car enthusiasts.",
+      "A rider profile with your garage, stats, photos, and ride history, plus a link you can share. Free on iPhone and Android.",
     keywords: [
       "rider profile app",
       "motorcycle rider profile",
@@ -305,11 +309,11 @@ export const landingPages: Record<string, LandingPage> = {
       "car enthusiast profile app",
     ],
     intro:
-      "Your INAZU profile is one home for how you ride—garage, weekly and monthly stats, saved activities, memories, and a link you can share with other enthusiasts.",
+      "Your INAZU profile shows your garage, stats, rides, and photos. Share the link with anyone.",
     sections: [
       {
         title: "Garage and stats in one place",
-        body: "Show the bikes and cars you ride, plus distance and activity totals over time. Weekly and monthly views help you see momentum without digging through separate apps.",
+        body: "Show the bikes and cars you ride, with distance and ride totals over time.",
         bullets: [
           "Public garage for bikes and cars",
           "Weekly and monthly distance stats",
@@ -319,11 +323,11 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Share your profile link",
-        body: "Copy your INAZU profile URL and send it anywhere. Friends can see your public garage, stats, and activities—then follow you in the app.",
+        body: "Copy your profile link and send it anywhere. Friends can see your public garage, stats, and rides, then follow you in the app.",
       },
       {
         title: "Connect with other riders",
-        body: "Search for users, send friend requests, and follow riders and drivers who share your interests. Climb following and global boards — or keep rivalries inside your crew where the mode actually matters.",
+        body: "Search for riders and follow them. Compete on global and following leaderboards, or keep it inside your crew.",
       },
     ],
     relatedSlugs: ["vehicle-garage", "share-rides", "crews"],
@@ -333,7 +337,7 @@ export const landingPages: Record<string, LandingPage> = {
     eyebrow: "Modes",
     title: "Standard, Sprint & Circuit Ride Modes",
     description:
-      "INAZU ride modes for bikes and cars: Standard free roam, Sprint finish-line races, and Circuit lap timing for go-karts and track days — GPS you can trust on real roads.",
+      "Three GPS ride modes for bikes and cars: Standard for any ride, Sprint to race the clock to a finish, and Circuit for lap timing on go-karts and track days.",
     keywords: [
       "inazu sprint",
       "inazu circuit",
@@ -344,20 +348,20 @@ export const landingPages: Record<string, LandingPage> = {
       "circuit mode gps",
     ],
     intro:
-      "Same GPS core, three different games. Standard for open roads, Sprint when you drop a finish and race the clock, Circuit when you draw a gate and time every lap — including go-kart nights.",
+      "Standard records any ride. Sprint times you from the start to a finish pin. Circuit times every lap through a gate you draw on the map.",
     sections: [
       {
         title: "Standard — open world",
-        body: "No finish line. Start tracking and ride. Built for touring days, city loops, and any session where the destination is optional.",
+        body: "No finish line. Start and ride. Use it for tours, commutes, and evening loops.",
         bullets: [
           "Live map, distance, and top speed",
-          "Background GPS while the ride is active",
+          "Keeps recording with the screen off",
           "Save the recap with notes and photos",
         ],
       },
       {
         title: "Sprint — race to a finish",
-        body: "Drop a finish pin and go. Point-to-point timing for canyon blasts, street challenges, and racing your friends to the same spot on a real map.",
+        body: "Drop a finish pin and go. The clock stops when you reach it, so friends can race the same route and compare.",
         bullets: [
           "Pick a finish on the map",
           "Race the clock to cross it",
@@ -366,10 +370,10 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Circuit — draw a gate, time laps",
-        body: "Sketch a start/finish line and INAZU counts crossings. Perfect for go-karting, track days, parking-lot loops, and any closed circuit you can run again and again.",
+        body: "Draw a start/finish line on the map and INAZU times each lap as you cross it. Made for go-karts, track days, and any loop you run again and again.",
         bullets: [
-          "Draw the gate once, reuse it",
-          "Lap times and consistency",
+          "Draw the gate on the map",
+          "Every lap timed",
           "Works with crew group rides too",
         ],
       },
@@ -381,7 +385,7 @@ export const landingPages: Record<string, LandingPage> = {
     eyebrow: "Crews",
     title: "Crews, Group Rides & Shared Leaderboards",
     description:
-      "Create INAZU crews, invite friends with a link, post Standard / Sprint / Circuit group rides, RSVP, race, then share memories and a board that matches the mode.",
+      "Create a crew, invite friends with a link, and post group rides in Standard, Sprint, or Circuit mode. Each ride gets its own leaderboard and photo album.",
     keywords: [
       "inazu crews",
       "group ride app",
@@ -392,11 +396,11 @@ export const landingPages: Record<string, LandingPage> = {
       "crew invite link",
     ],
     intro:
-      "Crews are the social layer on top of ride modes. Invite with a link, post the night, attach sessions, fill a memory wall, and climb a leaderboard that only that group ride cares about.",
+      "A crew is the group you ride with. Invite them with a link, post a ride, and everyone's session lands on the same leaderboard and photo album.",
     sections: [
       {
         title: "Invite your people",
-        body: "Send an invite link from the app. Friends tap it on their phone and open straight into your crew — no hunting through menus.",
+        body: "Send an invite link from the app. Friends tap it and land in your crew.",
         bullets: [
           "Public or private crews",
           "Invite links that open the app",
@@ -405,11 +409,11 @@ export const landingPages: Record<string, LandingPage> = {
       },
       {
         title: "Group rides in every mode",
-        body: "Post open-world, sprint, or circuit sessions with meetup windows and places. Riders RSVP, then start from the group ride so their session attaches to the night.",
+        body: "Post a Standard, Sprint, or Circuit ride with a time and meeting point. Riders RSVP and start from the group ride, so their session counts toward it.",
       },
       {
-        title: "Memories and a mode-aware board",
-        body: "After the session, photos live on the group ride memory wall. The leaderboard uses the metric that fits the mode — distance, top speed, or total time — so a circuit night is not ranked like a touring day.",
+        title: "Photos and a leaderboard for every ride",
+        body: "Photos go into the group ride's shared album. The leaderboard ranks riders by distance, top speed, or total time.",
       },
     ],
     relatedSlugs: ["ride-modes", "share-rides", "rider-profile"],

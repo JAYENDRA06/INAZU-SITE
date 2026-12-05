@@ -80,7 +80,7 @@ export default function DeleteAccountPage() {
         <section className="mt-10 surface-card space-y-4 rounded-3xl p-6 sm:p-8">
           <h2 className="font-display text-xl font-bold text-(--text-strong)">Option 1 — Delete in the app</h2>
           <ol className="list-decimal space-y-3 pl-6 text-sm leading-7 text-(--text-muted)">
-            <li>Open INAZU on your iPhone.</li>
+            <li>Open INAZU on your phone.</li>
             <li>Go to <strong className="text-(--text-strong)">Settings</strong>.</li>
             <li>Select <strong className="text-(--text-strong)">Account</strong> (or account management).</li>
             <li>Choose <strong className="text-(--text-strong)">Delete account</strong> and confirm.</li>

@@ -1,4 +1,4 @@
-import { appStoreUrl, contactEmail, defaultDescription, siteName, siteTagline, siteUrl } from "@/lib/site-config";
+import { appStoreUrl, contactEmail, playStoreUrl, defaultDescription, siteName, siteTagline, siteUrl } from "@/lib/site-config";
 import { absoluteUrl } from "@/lib/seo";
 
 export function organizationJsonLd() {
@@ -11,7 +11,7 @@ export function organizationJsonLd() {
     logo: `${siteUrl}/logo.svg`,
     description: defaultDescription,
     email: contactEmail,
-    sameAs: [appStoreUrl],
+    sameAs: [appStoreUrl, playStoreUrl],
     contactPoint: [
       {
         "@type": "ContactPoint",
@@ -46,27 +46,30 @@ export function softwareApplicationJsonLd() {
     alternateName: siteTagline,
     applicationCategory: "SportsApplication",
     applicationSubCategory: "Ride Tracking",
-    operatingSystem: "iOS",
+    operatingSystem: "iOS 15.1+, Android 7.0+",
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",
     },
-    downloadUrl: appStoreUrl,
-    installUrl: appStoreUrl,
+    downloadUrl: [appStoreUrl, playStoreUrl],
+    installUrl: [appStoreUrl, playStoreUrl],
     description: defaultDescription,
     url: siteUrl,
     image: `${siteUrl}/opengraph-image`,
     featureList: [
       "GPS ride tracking with live stats and route on the map",
+      "Sprint mode: race the clock to a finish pin",
+      "Circuit mode: GPS lap timing on a gate you draw",
+      "Crews, group rides, and per-ride leaderboards",
       "Saved ride recaps with path and session stats",
       "Garage-linked vehicle and profile statistics",
       "Weekly and monthly progress views",
-      "Speed vs distance charts and ride notes",
+      "Speed charts and ride notes",
       "Activity photos and Memories on profile",
       "Activity sharing with cards, links, WhatsApp, and Instagram Stories",
-      "Profile sharing and friend requests",
+      "Profile sharing and following other riders",
     ],
     publisher: { "@id": `${siteUrl}/#organization` },
   };

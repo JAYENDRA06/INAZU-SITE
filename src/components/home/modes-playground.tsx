@@ -217,8 +217,8 @@ export function HomeModesPlayground() {
             Three ways to turn asphalt into a game
           </h2>
           <p className="mt-4 text-sm leading-relaxed text-(--text-muted) sm:text-base">
-            Free roam when you want the road. Sprint when there&apos;s a finish to beat. Circuit when
-            you&apos;re looping a gate — go-karts, track days, parking-lot runs.
+            Standard for any ride. Sprint when there&apos;s a finish to beat. Circuit when you&apos;re
+            running laps: go-karts, track days, the loop behind your house.
           </p>
         </div>
 

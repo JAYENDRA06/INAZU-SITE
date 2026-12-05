@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { AppStoreCta } from "@/components/content-page";
+import { DownloadCta } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteHeader } from "@/components/site-header";
@@ -15,7 +15,7 @@ import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/structured-data";
 export const metadata: Metadata = buildPageMetadata({
   title: "Support",
   description:
-    "INAZU support: help with ride tracking, GPS, garage, account access, privacy, and the App Store download. Email support@inazu.app.",
+    "INAZU support: help with ride tracking, GPS, crews, your account, and privacy on iPhone and Android. Email support@inazu.app.",
   path: "/support",
   keywords: [
     "inazu support",
@@ -32,8 +32,8 @@ const quickHelp = [
     href: "/ride-tracking",
   },
   {
-    title: "Background GPS during rides",
-    body: "INAZU can record in the background while your screen is off during an active ride only. Location is not used when you are not riding.",
+    title: "Recording with the screen off",
+    body: "Once a ride starts, INAZU keeps recording when you lock your phone. Location is not used when you are not riding.",
     href: "/faq",
   },
   {
@@ -78,14 +78,14 @@ export default function SupportPage() {
           titleAs="h1"
         />
 
-        <AppStoreCta className="mt-8" label="Get INAZU on the App Store" />
+        <DownloadCta className="mt-8" />
 
         <div className="mt-10 space-y-8 text-(--text-muted)">
           <section className="surface-card space-y-4 rounded-3xl p-6 sm:p-8">
             <h2 className="text-lg font-semibold text-(--text-strong)">Contact support</h2>
             <p className="leading-7">
-              Email us and we&apos;ll get back to you as soon as we can. Include your device model, iOS version, and a
-              short description of the issue if you&apos;re reporting a bug.
+              Email us and we&apos;ll get back to you as soon as we can. For bugs, include your phone model, its iOS or
+              Android version, and what you were doing when it happened.
             </p>
             <a
               href={`mailto:${supportEmail}`}

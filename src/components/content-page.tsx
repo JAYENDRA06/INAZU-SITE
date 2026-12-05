@@ -1,30 +1,28 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import { appStoreUrl } from "@/lib/site-config";
+import { appStoreUrl, playStoreUrl } from "@/lib/site-config";
 
-type AppStoreCtaProps = {
+type DownloadCtaProps = {
   className?: string;
-  label?: string;
   note?: string;
 };
 
-export function AppStoreCta({
+export function DownloadCta({
   className = "",
-  label = "Download on the App Store",
-  note = "Free · iPhone · Requires iOS 15.1+",
-}: AppStoreCtaProps) {
+  note = "Free · iOS 15.1+ · Android 7.0+",
+}: DownloadCtaProps) {
   return (
     <div className={`flex flex-col gap-3 ${className}`}>
-      <a
-        href={appStoreUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="btn-primary w-fit"
-      >
-        {label}
-        <ArrowRight className="h-4 w-4" />
-      </a>
+      <div className="flex flex-wrap gap-3">
+        <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-fit">
+          Download on the App Store
+          <ArrowRight className="h-4 w-4" />
+        </a>
+        <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost w-fit">
+          Get it on Google Play
+        </a>
+      </div>
       {note ? <p className="text-xs text-(--text-muted)">{note}</p> : null}
     </div>
   );

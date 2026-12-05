@@ -7,17 +7,17 @@ export const faqItems: FaqItem[] = [
   {
     question: "What is INAZU?",
     answer:
-      "INAZU is a free ride companion for bike and car enthusiasts. Track GPS rides in Standard, Sprint, or Circuit mode, join crews and group rides, climb leaderboards, save recaps and memories, manage your garage, and share rides and profiles — all in one app.",
+      "INAZU is a free GPS ride tracker for motorcycles, bicycles, and cars. Record rides in Standard, Sprint, or Circuit mode, ride with a crew, climb leaderboards, keep a garage of your vehicles, and share your rides.",
   },
   {
     question: "Is INAZU free?",
     answer:
-      "Yes. INAZU is free to download on the App Store. There are no subscriptions required to track rides, save recaps, or use your garage. Android beta is also available.",
+      "Yes. INAZU is free on the App Store and Google Play. Tracking, recaps, crews, leaderboards, and the garage need no subscription.",
   },
   {
-    question: "What iPhone do I need for INAZU?",
+    question: "Which phones does INAZU work on?",
     answer:
-      "INAZU requires iOS 15.1 or later. It is built for iPhone and is available on the App Store in supported regions.",
+      "iPhones on iOS 15.1 or later, and Android phones on Android 7.0 or later. Get it from the App Store or Google Play.",
   },
   {
     question: "Does INAZU track my location when I'm not riding?",
@@ -35,19 +35,19 @@ export const faqItems: FaqItem[] = [
       "Open the Ride tab, pick a vehicle from your garage, choose a mode (and finish or gate if the mode needs it), then start. INAZU records your GPS path and shows live distance, speed, duration, and your route on the map.",
   },
   {
-    question: "Can INAZU record rides in the background?",
+    question: "Does INAZU keep recording when my screen is off?",
     answer:
-      "Yes, during an active ride only. After you agree to the in-app disclosure, allow always / all-the-time location so tracking continues when the screen is off. Location is not used outside an active ride.",
+      "Yes. Once you start a ride, INAZU keeps recording when you lock the phone or switch apps. It only needs \"While using the app\" location access. When the ride ends, tracking stops.",
   },
   {
     question: "What are Crews and group rides?",
     answer:
-      "Crews are your circle in INAZU. Create a public or private crew, share an invite link (/crews/join), post group rides in Standard, Sprint, or Circuit, RSVP, attach your sessions, then share memories and a leaderboard for that ride.",
+      "A crew is the group you ride with. Create a public or private crew and share the invite link. Post a group ride in Standard, Sprint, or Circuit mode. Riders RSVP and start their session from the group ride. Afterwards the ride gets a shared photo album and its own leaderboard.",
   },
   {
     question: "How do INAZU leaderboards work?",
     answer:
-      "You get global and following boards (for example by distance or top speed). Inside a group ride, the board uses the metric that matches the mode — so circuit nights and touring days are not ranked the same way.",
+      "There are global boards and boards for the people you follow. Rank them by distance, top speed, number of rides, or moving time. Each group ride also has its own board, ranked by distance, top speed, or total time.",
   },
   {
     question: "What is the garage in INAZU?",
@@ -57,12 +57,12 @@ export const faqItems: FaqItem[] = [
   {
     question: "What do I get when I save a ride?",
     answer:
-      "When you finish and save, you get a full recap: your route on the map, session stats, a speed vs distance chart, and any title or notes you added. You can also attach photos as memories. Garage and profile totals update on save.",
+      "A recap with your route on the map, distance, top speed, moving time, a speed chart, and your title and notes. Add photos if you like. Your profile and garage totals update when you save.",
   },
   {
     question: "How do I share a ride?",
     answer:
-      "Open any saved ride recap and tap share. INAZU creates an activity card with your route and stats that you can send as a link, to WhatsApp, or to Instagram Stories. Sharing is optional—you control what you post.",
+      "Open a saved ride and tap share. INAZU makes a card with your route and stats. Post it to Instagram Stories, send it on WhatsApp, save the image, or share a link.",
   },
   {
     question: "What are Memories in INAZU?",
@@ -72,7 +72,7 @@ export const faqItems: FaqItem[] = [
   {
     question: "Can I share my INAZU profile?",
     answer:
-      "Yes. Copy your profile link from the app and share it anywhere. Others can see your public garage, stats, and activities—or request to follow you. Use a private profile if you prefer to keep things hidden.",
+      "Yes. Copy your profile link from the app. Anyone with it can see your public garage, stats, and rides, and follow you. Make your profile private to hide them.",
   },
   {
     question: "Can I edit or delete past activities?",
@@ -92,12 +92,12 @@ export const faqItems: FaqItem[] = [
   {
     question: "Does INAZU work for motorcycles, bicycles, and cars?",
     answer:
-      "Yes. INAZU is built for bike and car enthusiasts. Add any combination of bikes and cars to your garage and track sessions for each — including go-kart nights in Circuit mode.",
+      "Yes. Add any mix of motorcycles, bicycles, and cars to your garage and pick one before each ride. Circuit mode works for go-karts too.",
   },
   {
     question: "Are emergency contacts available while riding?",
     answer:
-      "Yes. INAZU includes quick access to emergency contacts during an active ride so they are easy to reach when you need them.",
+      "Yes. Save emergency contacts in the app and reach them with one tap from the ride screen.",
   },
   {
     question: "How do I delete my INAZU account?",
@@ -107,11 +107,11 @@ export const faqItems: FaqItem[] = [
   {
     question: "What's coming next to INAZU?",
     answer:
-      "Modes, crews, group rides, and leaderboards are live today. Coming next: a quieter follower feed of rides from people you actually follow.",
+      "A feed of rides from the people you follow. Tell us what else you want at hello@inazu.app.",
   },
   {
     question: "How do I contact INAZU support?",
     answer:
-      "Email support@inazu.app with your device model, iOS version, and a short description of your question or issue. Visit our Support page for more help topics.",
+      "Email support@inazu.app. For bugs, include your phone model, its iOS or Android version, and what you were doing when it happened.",
   },
 ];
