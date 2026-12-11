@@ -4,7 +4,6 @@ import Link from "next/link";
 import { DownloadCta } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
-import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { faqItems } from "@/content/faq";
 import { landingPages } from "@/content/landing-pages";
@@ -43,7 +42,7 @@ const quickHelp = [
   },
   {
     title: "Privacy and account deletion",
-    body: "Manage privacy settings, private profiles, and account deletion from Settings—or use our account deletion page.",
+    body: "Manage privacy settings, private profiles, and account deletion from Settings, or use our account deletion page.",
     href: "/delete-account",
   },
 ];
@@ -69,12 +68,11 @@ export default function SupportPage() {
           }),
         ]}
       />
-      <SiteHeader />
       <div className="mx-auto mt-12 w-full max-w-3xl">
         <SectionHeading
           eyebrow="Support"
           title="How can we help?"
-          description="Questions about INAZU, your account, or ride tracking—we're here."
+          description="Questions about INAZU, your account, or ride tracking? We're here."
           titleAs="h1"
         />
 

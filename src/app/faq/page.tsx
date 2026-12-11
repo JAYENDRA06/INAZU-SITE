@@ -5,7 +5,6 @@ import { DownloadCta, ContentPageShell, FaqList } from "@/components/content-pag
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { faqItems } from "@/content/faq";
 import { landingPages } from "@/content/landing-pages";
 import { buildPageMetadata } from "@/lib/seo";
@@ -55,7 +54,6 @@ export default function FaqPage() {
           faqPageJsonLd(faqItems),
         ]}
       />
-      <SiteHeader />
       <ContentPageShell>
         <SectionHeading
           eyebrow="FAQ"

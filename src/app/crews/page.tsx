@@ -6,7 +6,6 @@ import { DownloadCta, ContentPageShell, RelatedPages } from "@/components/conten
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { getLandingPage, landingPages } from "@/content/landing-pages";
 import { buildPageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/structured-data";
@@ -53,7 +52,6 @@ export default function CrewsLandingPage() {
           }),
         ]}
       />
-      <SiteHeader />
       <ContentPageShell>
         <SectionHeading
           eyebrow={page.eyebrow}

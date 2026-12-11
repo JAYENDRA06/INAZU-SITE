@@ -4,6 +4,7 @@ import {
   allowIndexing,
   contactEmail,
   defaultDescription,
+  homeTitle,
   keywords,
   locale,
   siteName,
@@ -115,7 +116,7 @@ export function buildPageMetadata({
 export const rootMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${siteName} — Home for Bike & Car Enthusiasts`,
+    default: homeTitle,
     template: titleTemplate,
   },
   description: defaultDescription,
@@ -151,7 +152,7 @@ export const rootMetadata: Metadata = {
     locale,
     url: siteUrl,
     siteName,
-    title: `${siteName} — Home for Bike & Car Enthusiasts`,
+    title: homeTitle,
     description: defaultDescription,
     images: [
       {
@@ -164,7 +165,7 @@ export const rootMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteName} — Home for Bike & Car Enthusiasts`,
+    title: homeTitle,
     description: defaultDescription,
     images: ["/twitter-image"],
   },

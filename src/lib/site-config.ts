@@ -6,6 +6,9 @@ export const siteName = "INAZU";
 
 export const siteTagline = "Your ride companion";
 
+/** Matches the store listing name, so search results and the stores read the same. */
+export const homeTitle = "INAZU: Motorcycle Ride Tracker & GPS Lap Timer";
+
 export const defaultDescription =
   "INAZU is a free GPS ride tracker for motorcycles, bicycles, and cars on iPhone and Android. Time sprints and laps, ride with your crew, and climb leaderboards.";
 

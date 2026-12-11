@@ -1,9 +1,8 @@
 import Link from "next/link";
 
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { buildCrewJoinWebUrl } from "@/lib/crew-links";
-import { appStoreUrl, playStoreUrl, siteName } from "@/lib/site-config";
+import { appStoreUrl, playStoreUrl } from "@/lib/site-config";
 
 type Props = {
   tag?: string;
@@ -16,11 +15,7 @@ export function CrewLinkFallback({ tag, password }: Props) {
 
   return (
     <>
-      <SiteHeader />
       <main className="mx-auto flex min-h-[70vh] w-full max-w-3xl flex-col items-center px-6 pb-16 pt-24 text-center sm:pt-28">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-(--text-muted)">
-          {siteName} crew
-        </p>
         <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-(--text-strong)">
           {label}
         </h1>

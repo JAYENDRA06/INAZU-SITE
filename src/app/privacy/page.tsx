@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
 import { LegalDocument } from "@/components/legal-document";
 import { SectionHeading } from "@/components/section-heading";
-import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { privacyPolicyEffectiveDate, privacyPolicySections } from "@/content/legal/privacy-policy";
 import { buildPageMetadata } from "@/lib/seo";
@@ -48,7 +47,6 @@ export default async function PrivacyPage({ searchParams }: PrivacyPageProps) {
           }),
         ]}
       />
-      {!isEmbedded && <SiteHeader />}
       <div className="mx-auto mt-12 w-full max-w-3xl">
         <SectionHeading
           eyebrow="Privacy"

@@ -1,4 +1,5 @@
-import { appStoreUrl, contactEmail, playStoreUrl, defaultDescription, siteName, siteTagline, siteUrl } from "@/lib/site-config";
+import { appStoreUrl, contactEmail, playStoreUrl, defaultDescription, homeTitle, siteName, siteTagline, siteUrl } from "@/lib/site-config";
+import { APP_SCREENS, APP_TOUR_POSTER, APP_TOUR_VIDEO } from "@/lib/home-videos";
 import { absoluteUrl } from "@/lib/seo";
 
 export function organizationJsonLd() {
@@ -40,7 +41,7 @@ export function webSiteJsonLd() {
 export function softwareApplicationJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": ["SoftwareApplication", "MobileApplication"],
     "@id": `${siteUrl}/#software`,
     name: siteName,
     alternateName: siteTagline,
@@ -58,6 +59,7 @@ export function softwareApplicationJsonLd() {
     description: defaultDescription,
     url: siteUrl,
     image: `${siteUrl}/opengraph-image`,
+    screenshot: Object.values(APP_SCREENS).map((path) => `${siteUrl}${path}`),
     featureList: [
       "GPS ride tracking with live stats and route on the map",
       "Sprint mode: race the clock to a finish pin",
@@ -127,13 +129,32 @@ export function faqPageJsonLd(items: { question: string; answer: string }[]) {
   };
 }
 
+/** The homepage's app tour, so it can show as a video result. */
+export function appTourVideoJsonLd() {
+  return {
+    "@type": "VideoObject",
+    "@id": `${siteUrl}/#app-tour`,
+    name: "INAZU app tour",
+    description:
+      "A 31 second walkthrough of the INAZU app: the home screen and ride modes, leaderboards, crews, your stats, and a saved ride with its route and speed chart.",
+    thumbnailUrl: [`${siteUrl}${APP_TOUR_POSTER}`],
+    contentUrl: `${siteUrl}${APP_TOUR_VIDEO}`,
+    uploadDate: "2026-12-08",
+    duration: "PT31S",
+    isFamilyFriendly: true,
+    publisher: { "@id": `${siteUrl}/#organization` },
+  };
+}
+
 export function homePageJsonLdGraph() {
   return {
     "@context": "https://schema.org",
-    "@graph": [organizationJsonLd(), webSiteJsonLd(), softwareApplicationJsonLd(), webPageJsonLd({
-      path: "/",
-      title: `${siteName} — Home for Bike & Car Enthusiasts`,
-      description: defaultDescription,
-    })],
+    "@graph": [
+      organizationJsonLd(),
+      webSiteJsonLd(),
+      softwareApplicationJsonLd(),
+      appTourVideoJsonLd(),
+      { ...webPageJsonLd({ path: "/", title: homeTitle, description: defaultDescription }), primaryImageOfPage: `${siteUrl}${APP_TOUR_POSTER}`, video: { "@id": `${siteUrl}/#app-tour` } },
+    ].map((node: Record<string, unknown>) => ({ ...node, "@context": undefined })),
   };
 }

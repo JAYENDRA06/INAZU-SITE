@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 
 import { appStoreUrl, playStoreUrl } from "@/lib/site-config";
 
@@ -10,20 +9,19 @@ type DownloadCtaProps = {
 
 export function DownloadCta({
   className = "",
-  note = "Free · iOS 15.1+ · Android 7.0+",
+  note = "Free. iOS 15.1 or later, Android 7.0 or later.",
 }: DownloadCtaProps) {
   return (
     <div className={`flex flex-col gap-3 ${className}`}>
       <div className="flex flex-wrap gap-3">
         <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary w-fit">
           Download on the App Store
-          <ArrowRight className="h-4 w-4" />
         </a>
         <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost w-fit">
           Get it on Google Play
         </a>
       </div>
-      {note ? <p className="text-xs text-(--text-muted)">{note}</p> : null}
+      {note ? <p className="text-sm text-(--text-muted)">{note}</p> : null}
     </div>
   );
 }
@@ -46,11 +44,11 @@ type FaqListProps = {
 
 export function FaqList({ items }: FaqListProps) {
   return (
-    <div className="mt-8 space-y-3">
+    <div className="mt-8">
       {items.map((item) => (
         <details
           key={item.question}
-          className="group surface-card rounded-2xl border border-(--border-soft) px-5 py-4 open:border-(--accent)"
+          className="group border-t border-(--border-soft) py-5 last:border-b"
         >
           <summary className="cursor-pointer list-none font-semibold text-(--text-strong) marker:content-none [&::-webkit-details-marker]:hidden">
             <span className="flex items-start justify-between gap-4">
@@ -58,7 +56,7 @@ export function FaqList({ items }: FaqListProps) {
               <span className="mt-0.5 shrink-0 text-(--text-muted) transition group-open:rotate-45">+</span>
             </span>
           </summary>
-          <p className="mt-3 text-sm leading-7 text-(--text-muted)">{item.answer}</p>
+          <p className="mt-3 max-w-[65ch] leading-7 text-(--text-muted)">{item.answer}</p>
         </details>
       ))}
     </div>
@@ -80,7 +78,7 @@ export function RelatedPages({ links }: RelatedPagesProps) {
           <li key={link.href}>
             <Link
               href={link.href}
-              className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent)"
+              className="block rounded-xl bg-(--surface) px-4 py-3 font-medium text-(--text-strong) transition-colors hover:text-(--accent)"
             >
               {link.label}
             </Link>
