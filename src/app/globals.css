@@ -205,7 +205,7 @@ h1, h2, h3 { color: var(--color-ink); }
 .icon-btn svg { width: 20px; height: 20px; }
 .slab__menu { display: grid; gap: var(--space-2xs); padding-block: var(--space-md) var(--space-lg); border-top: 1px solid var(--color-rule); }
 .slab__menu a { padding: var(--space-sm) 0; font-size: var(--text-md); }
-.slab__menu .btn-primary { margin-top: var(--space-sm); }
+.slab__menu .btn-primary { margin-top: var(--space-sm); color: var(--color-accent-ink); font-weight: 700; }
 .slab__toggle { display: none; }
 @media (max-width: 60rem) {
   .slab__links, .slab__get { display: none; }
@@ -218,7 +218,7 @@ h1, h2, h3 { color: var(--color-ink); }
 /* Hero, Counter: the head and the download beside the app at work */
 .hero { padding-block: var(--space-xl) var(--space-2xl); }
 .hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-2xl); align-items: center; min-height: calc(100svh - 68px - var(--space-xl) - var(--space-2xl)); }
-.hero h1 { font-size: clamp(3rem, 6.4vw, 6rem); line-height: 0.98; max-width: 11ch; }
+.hero h1 { font-size: clamp(3rem, 6.4vw, 5.75rem); line-height: 0.98; max-width: 11ch; }
 .hero .lead { margin-top: var(--space-lg); color: var(--color-ink-2); max-width: 34ch; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xl); }
 .hero__note { margin-top: var(--space-md); color: var(--color-muted); font-size: var(--text-sm); }
@@ -515,7 +515,7 @@ main a:focus-visible, summary:focus-visible { outline: 2px solid var(--color-foc
    Base is the static hero (the app tour alone); hero-ride.tsx drives --swap and data-beat under the same query ——— */
 .ride { display: grid; justify-self: end; min-width: 0; }
 .ride > * { grid-area: 1 / 1; }
-.ride__figure { display: none; margin: 0; width: min(38rem, 44vw); gap: var(--space-md); align-content: center; }
+.ride__figure { display: none; margin: 0; width: min(34rem, 40vw); gap: var(--space-md); align-content: center; }
 .ride__stage { aspect-ratio: 5 / 4; width: 100%; --hairline-stroke: 1.25; }
 .ride__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); margin: 0; padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
 .ride__stats > div { opacity: 0.35; transform: translateY(6px); transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out); }
@@ -524,20 +524,29 @@ main a:focus-visible, summary:focus-visible { outline: 2px solid var(--color-foc
 .ride__stats dd { margin: var(--space-2xs) 0 0; font-family: var(--font-display); font-size: var(--text-xl); color: var(--color-ink); white-space: nowrap; }
 .ride__stats > div:last-child[data-on] dd { color: var(--accent-line); }
 
-@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 37.5rem) {
+/* Touch screens go by device height: the browser bars change the window height mid-scroll, which would flip the layout.
+   30rem only rules out phones on their side. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-width: 22rem) and (((pointer: fine) and (min-height: 37.5rem)) or ((pointer: coarse) and (min-device-height: 46rem) and (min-height: 30rem))) {
   .hero { height: 280svh; padding-block: 0; }
   .hero__pin { position: sticky; top: 68px; height: calc(100svh - 68px); display: grid; align-items: center; overflow: clip; }
   .hero__grid { min-height: 0; }
+  .ride .phone { min-width: min(15rem, calc((100svh - 68px - 2 * var(--space-md) - 56px) * 384 / 832)); }
   .ride__figure { display: grid; opacity: calc(1 - var(--swap, 0)); transform: scale(calc(1 - var(--swap, 0) * 0.08)); }
   .ride .hero__stage { justify-self: center; align-self: center; opacity: var(--swap, 0); transform: translateY(calc((1 - var(--swap, 0)) * 3rem)); }
   .hero:not([data-beat="app"]) .ride .hero__stage { visibility: hidden; }
 }
-@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 37.5rem) and (max-width: 60rem) {
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-width: 22rem) and (((pointer: fine) and (min-height: 37.5rem)) or ((pointer: coarse) and (min-device-height: 46rem) and (min-height: 30rem))) and (max-width: 60rem) {
   .hero { height: 240svh; }
-  .hero__grid { gap: var(--space-lg); }
-  .ride { justify-self: stretch; }
-  .ride__figure { width: 100%; gap: var(--space-sm); }
-  .ride__stage { aspect-ratio: 16 / 10; }
+  .hero__pin { grid-template-rows: minmax(0, 1fr); }
+  /* The figure takes only the height the text leaves, so nothing is clipped by the pin */
+  .hero__grid { gap: var(--space-md); height: 100%; padding-block: var(--space-md); grid-template-rows: auto minmax(0, 1fr); }
+  .hero h1 { font-size: clamp(2.5rem, 12.4vw, max(3rem, 6.4vw)); }
+  .hero .lead { margin-top: var(--space-md); }
+  .hero__actions { margin-top: var(--space-lg); }
+  .ride { place-self: stretch; min-height: 0; grid-template-rows: minmax(0, 1fr); }
+  .ride__figure { width: 100%; min-height: 0; gap: var(--space-sm); grid-template-rows: minmax(0, 1fr) auto; align-content: stretch; }
+  .ride__stage { aspect-ratio: auto; min-height: 0; max-height: 26rem; align-self: center; height: 100%; }
+  .ride__stage svg { width: 100%; height: 100%; }
   .ride__stats dd { font-size: var(--text-lg); }
   /* One column has no room beside the head, so the app takes the whole pinned screen and the rest fades */
   .hero__grid > div:first-child { opacity: calc(1 - var(--swap, 0)); }
