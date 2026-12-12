@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { Bike, Car, Check, ImagePlus } from "lucide-react";
 import { plannedFeatures } from "@/lib/features";
 import { APP_SCREENS } from "@/lib/home-videos";
@@ -40,7 +41,7 @@ export function HomeFeatures() {
               </ul>
             </div>
             <h3>Garage</h3>
-            <p>Pick the bike or car before you ride.</p>
+            <p>Pick the bike or car from <Link href="/vehicle-garage">your garage</Link> before you ride.</p>
           </article>
 
           <article className="tile tile--memories">
@@ -52,7 +53,7 @@ export function HomeFeatures() {
               </div>
             </div>
             <h3>Memories</h3>
-            <p>Three photos a ride. Group rides share an album.</p>
+            <p>Three <Link href="/ride-memories">photos a ride</Link>. Group rides share an album.</p>
           </article>
 
           <article className="tile tile--tall tile--share">
@@ -68,7 +69,7 @@ export function HomeFeatures() {
               </div>
             </div>
             <h3>Share the ride</h3>
-            <p>A ride card or sticker for Stories and WhatsApp.</p>
+            <p>A <Link href="/share-rides">ride card</Link> or sticker for Stories and WhatsApp.</p>
           </article>
         </div>
       </div>

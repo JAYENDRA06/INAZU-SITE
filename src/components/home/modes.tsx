@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRef, useState, type KeyboardEvent } from "react";
 import { rideModeStories, type RideModeId } from "@/lib/features";
 import { ModeFigure, type FigureName } from "./mode-figure";
@@ -75,6 +76,10 @@ export function HomeModes() {
           <ModeFigure key={fig.name} name={fig.name} label={fig.label} autoLap={chosen} />
           <div className="modes__copy">
             <p>{story.body}</p>
+            <p>
+              More on the <Link href="/ride-modes">ride modes</Link> and the{" "}
+              <Link href="/gps-lap-timer">GPS lap timer</Link>.
+            </p>
           </div>
         </div>
       </div>

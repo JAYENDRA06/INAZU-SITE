@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -74,6 +75,41 @@ export default async function LandingPage({ params }: PageProps) {
 
         <DownloadCta className="mt-8" />
 
+        {page.image ? (
+          <div
+            className="shot mx-auto mt-12"
+            style={{ width: "min(16rem, 100%)", aspectRatio: `${page.image.width} / ${page.image.height}` }}
+          >
+            <Image {...page.image} alt={page.image.alt} sizes="256px" />
+          </div>
+        ) : null}
+
+        {page.comparison ? (
+          <div className="mt-12 overflow-x-auto" role="region" aria-label="Comparison table" tabIndex={0}>
+            <table className="w-full table-fixed border-collapse wrap-break-word text-left text-sm leading-6">
+              <caption className="pb-4 text-left text-(--text-muted)">
+                INAZU and {page.comparison.competitor}, checked against each app&apos;s public listing in December 2026.
+              </caption>
+              <thead>
+                <tr className="border-b border-(--border-soft) text-(--text-strong)">
+                  <th scope="col" className="py-3 pr-4">Feature</th>
+                  <th scope="col" className="py-3 pr-4">INAZU</th>
+                  <th scope="col" className="py-3">{page.comparison.competitor}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {page.comparison.rows.map(([feature, inazu, other]) => (
+                  <tr key={feature} className="border-b border-(--border-soft) align-top text-(--text-muted)">
+                    <th scope="row" className="py-3 pr-4 font-medium text-(--text-strong)">{feature}</th>
+                    <td className="py-3 pr-4">{inazu}</td>
+                    <td className="py-3">{other}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : null}
+
         <div className="mt-12 space-y-8">
           {page.sections.map((section) => (
             <section key={section.title} className="surface-card space-y-4 rounded-3xl p-6 sm:p-8">
@@ -85,6 +121,14 @@ export default async function LandingPage({ params }: PageProps) {
                     <li key={bullet}>{bullet}</li>
                   ))}
                 </ul>
+              ) : null}
+              {section.link ? (
+                <Link
+                  href={section.link.href}
+                  className="inline-block text-(--accent-line) underline-offset-2 hover:underline"
+                >
+                  {section.link.label}
+                </Link>
               ) : null}
             </section>
           ))}

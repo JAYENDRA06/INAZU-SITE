@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import {
   allowIndexing,
+  appStoreId,
   contactEmail,
   defaultDescription,
   homeTitle,
@@ -126,6 +127,7 @@ export const rootMetadata: Metadata = {
   publisher: siteName,
   applicationName: siteName,
   referrer: "origin-when-cross-origin",
+  itunes: { appId: appStoreId },
   formatDetection: {
     email: false,
     address: false,

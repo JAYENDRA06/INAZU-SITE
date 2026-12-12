@@ -7,6 +7,7 @@ import { APP_SCREENS, APP_TOUR_POSTER, APP_TOUR_VIDEO } from "@/lib/home-videos"
 export default function sitemap(): MetadataRoute.Sitemap {
   return publicRoutes.map((route) => ({
     url: absoluteUrl(route.path),
+    lastModified: route.lastModified,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
     ...(route.path === "/"

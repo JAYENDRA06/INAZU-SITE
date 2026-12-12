@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { appStoreUrl, playStoreUrl } from "@/lib/site-config";
 import { APP_SCREENS } from "@/lib/home-videos";
 
@@ -16,6 +17,11 @@ export function HomeDownload() {
               Get it on Google Play
             </a>
           </div>
+          <p className="hero__note">
+            A free tracker for <Link href="/motorcycle-ride-tracker">motorcycle rides</Link>,{" "}
+            <Link href="/car-trip-tracker">car trips</Link> and <Link href="/bike-ride-tracker">bike rides</Link>.
+            Riding a motorbike and used to Strava? <Link href="/strava-alternative-motorcycle">See how they compare</Link>.
+          </p>
           <dl>
             <div>
               <dt>iPhone</dt>

@@ -1,6 +1,5 @@
-/** Production site URL — set NEXT_PUBLIC_SITE_URL in deploy env if different. */
-export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ?? "https://www.inazu.app";
+/** Must be the www host: inazu.app redirects here, and canonicals pointing at a redirect keep pages out of search. */
+export const siteUrl = "https://www.inazu.app";
 
 export const siteName = "INAZU";
 
@@ -16,7 +15,9 @@ export const contactEmail = "hello@inazu.app";
 
 export const supportEmail = "support@inazu.app";
 
-export const appStoreUrl = "https://apps.apple.com/us/app/inazu/id6775971770";
+export const appStoreId = "6775971770";
+
+export const appStoreUrl = `https://apps.apple.com/us/app/inazu/id${appStoreId}`;
 
 export const playStoreUrl =
   process.env.NEXT_PUBLIC_PLAY_STORE_URL ??
@@ -81,22 +82,35 @@ export const keywords = [
   "ride leaderboard app",
 ] as const;
 
-export const publicRoutes = [
-  { path: "/", changeFrequency: "weekly" as const, priority: 1 },
-  { path: "/faq", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/motorcycle-ride-tracker", changeFrequency: "monthly" as const, priority: 0.85 },
-  { path: "/car-trip-tracker", changeFrequency: "monthly" as const, priority: 0.85 },
-  { path: "/bike-ride-tracker", changeFrequency: "monthly" as const, priority: 0.85 },
-  { path: "/ride-tracking", changeFrequency: "monthly" as const, priority: 0.85 },
-  { path: "/vehicle-garage", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/share-rides", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/ride-memories", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/rider-profile", changeFrequency: "monthly" as const, priority: 0.8 },
-  { path: "/ride-modes", changeFrequency: "monthly" as const, priority: 0.85 },
-  { path: "/crews", changeFrequency: "monthly" as const, priority: 0.85 },
-  { path: "/about", changeFrequency: "monthly" as const, priority: 0.7 },
-  { path: "/delete-account", changeFrequency: "monthly" as const, priority: 0.5 },
-  { path: "/support", changeFrequency: "monthly" as const, priority: 0.6 },
-  { path: "/privacy", changeFrequency: "monthly" as const, priority: 0.4 },
-  { path: "/terms", changeFrequency: "monthly" as const, priority: 0.4 },
-] as const;
+type PublicRoute = {
+  path: string;
+  changeFrequency: "weekly" | "monthly";
+  priority: number;
+  /** Set this when the page's content really changes; search engines ignore dates that do not match. */
+  lastModified?: string;
+};
+
+export const publicRoutes: PublicRoute[] = [
+  { path: "/", changeFrequency: "weekly", priority: 1, lastModified: "2026-12-12" },
+  { path: "/faq", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/motorcycle-ride-tracker", changeFrequency: "monthly", priority: 0.85, lastModified: "2026-12-12" },
+  { path: "/car-trip-tracker", changeFrequency: "monthly", priority: 0.85, lastModified: "2026-12-12" },
+  { path: "/bike-ride-tracker", changeFrequency: "monthly", priority: 0.85, lastModified: "2026-12-12" },
+  { path: "/ride-tracking", changeFrequency: "monthly", priority: 0.85, lastModified: "2026-12-12" },
+  { path: "/vehicle-garage", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/share-rides", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-12" },
+  { path: "/ride-memories", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/rider-profile", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-12" },
+  { path: "/ride-modes", changeFrequency: "monthly", priority: 0.85 },
+  { path: "/crews", changeFrequency: "monthly", priority: 0.85, lastModified: "2026-12-12" },
+  { path: "/gps-lap-timer", changeFrequency: "monthly", priority: 0.85, lastModified: "2026-12-12" },
+  { path: "/strava-alternative-motorcycle", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-12" },
+  { path: "/rever-alternative", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-12" },
+  { path: "/calimoto-alternative", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-12" },
+  { path: "/racechrono-alternative", changeFrequency: "monthly", priority: 0.8, lastModified: "2026-12-12" },
+  { path: "/about", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/delete-account", changeFrequency: "monthly", priority: 0.5 },
+  { path: "/support", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/privacy", changeFrequency: "monthly", priority: 0.4 },
+  { path: "/terms", changeFrequency: "monthly", priority: 0.4 },
+];

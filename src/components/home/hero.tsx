@@ -13,7 +13,7 @@ export function HomeHero() {
           <div>
             <h1 id="hero-title">Ride. Record. Rank. Flex.</h1>
             <p className="lead">
-              Track every ride, time sprints and laps, outrank your crew, then share it.
+              The GPS ride tracker for motorcycles, bikes and cars. Time sprints and laps, then outrank your crew.
             </p>
             <div className="hero__actions">
               <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">

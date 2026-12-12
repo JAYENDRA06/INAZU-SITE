@@ -13,6 +13,7 @@ const footerLinks = [
 const guideLinks = [
   { label: "Ride tracking", href: "/ride-tracking" },
   { label: "Ride modes", href: "/ride-modes" },
+  { label: "GPS lap timer", href: "/gps-lap-timer" },
   { label: "Crews", href: "/crews" },
   { label: "Share rides", href: "/share-rides" },
   { label: "Ride memories", href: "/ride-memories" },
@@ -21,6 +22,10 @@ const guideLinks = [
   { label: "Car trip tracker", href: "/car-trip-tracker" },
   { label: "Bike ride tracker", href: "/bike-ride-tracker" },
   { label: "Vehicle garage", href: "/vehicle-garage" },
+  { label: "Strava alternative", href: "/strava-alternative-motorcycle" },
+  { label: "REVER alternative", href: "/rever-alternative" },
+  { label: "calimoto alternative", href: "/calimoto-alternative" },
+  { label: "RaceChrono alternative", href: "/racechrono-alternative" },
 ];
 
 export function SiteFooter() {
