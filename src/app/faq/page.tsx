@@ -5,7 +5,6 @@ import { DownloadCta, ContentPageShell, FaqList } from "@/components/content-pag
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { faqItems } from "@/content/faq";
 import { landingPages } from "@/content/landing-pages";
 import { buildPageMetadata } from "@/lib/seo";
@@ -55,7 +54,6 @@ export default function FaqPage() {
           faqPageJsonLd(faqItems),
         ]}
       />
-      <SiteHeader />
       <ContentPageShell>
         <SectionHeading
           eyebrow="FAQ"
@@ -74,7 +72,7 @@ export default function FaqPage() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent)"
+                  className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent-line)"
                 >
                   {link.label}
                 </Link>
@@ -87,11 +85,11 @@ export default function FaqPage() {
           <h2 className="font-display text-xl font-bold text-(--text-strong)">Still need help?</h2>
           <p className="mt-3 leading-7 text-(--text-muted)">
             Email{" "}
-            <a href="mailto:support@inazu.app" className="text-(--accent) underline-offset-2 hover:underline">
+            <a href="mailto:support@inazu.app" className="text-(--accent-line) underline-offset-2 hover:underline">
               support@inazu.app
             </a>{" "}
             or visit the{" "}
-            <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+            <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
               Support page
             </Link>
             .

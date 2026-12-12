@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
 import { LegalDocument } from "@/components/legal-document";
 import { SectionHeading } from "@/components/section-heading";
-import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { termsEffectiveDate, termsSections } from "@/content/legal/terms-of-service";
 import { buildPageMetadata } from "@/lib/seo";
@@ -47,7 +46,6 @@ export default async function TermsPage({ searchParams }: TermsPageProps) {
           }),
         ]}
       />
-      {!isEmbedded && <SiteHeader />}
       <div className="mx-auto mt-12 w-full max-w-3xl">
         <SectionHeading
           eyebrow="Terms"

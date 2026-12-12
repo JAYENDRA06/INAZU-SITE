@@ -5,7 +5,6 @@ import { DownloadCta, ContentPageShell } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { buildPageMetadata } from "@/lib/seo";
 import { contactEmail, siteName } from "@/lib/site-config";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/structured-data";
@@ -65,7 +64,6 @@ export default function AboutPage() {
           }),
         ]}
       />
-      <SiteHeader />
       <ContentPageShell>
         <SectionHeading
           eyebrow="About"
@@ -90,19 +88,19 @@ export default function AboutPage() {
         <section className="mt-12 surface-card rounded-3xl p-6 sm:p-8">
           <h2 className="font-display text-xl font-bold text-(--text-strong)">Talk to us</h2>
           <p className="mt-3 leading-7 text-(--text-muted)">
-            Questions, ideas, or crew stories — write{" "}
+            Questions, ideas, or crew stories? Write{" "}
             <a
               href={`mailto:${contactEmail}`}
-              className="text-(--accent) underline-offset-2 hover:underline"
+              className="text-(--accent-line) underline-offset-2 hover:underline"
             >
               {contactEmail}
             </a>
             . Or check the{" "}
-            <Link href="/faq" className="text-(--accent) underline-offset-2 hover:underline">
+            <Link href="/faq" className="text-(--accent-line) underline-offset-2 hover:underline">
               FAQ
             </Link>{" "}
             and{" "}
-            <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+            <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
               support
             </Link>{" "}
             pages.

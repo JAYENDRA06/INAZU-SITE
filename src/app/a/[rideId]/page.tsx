@@ -6,7 +6,6 @@ import { notFound } from "next/navigation";
 import { ActivityAppHandoff } from "@/components/activity-app-handoff";
 import { ActivityLinkFallback } from "@/components/activity-link-fallback";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { buildActivityWebUrl } from "@/lib/activity-links";
 import {
   fetchPublicActivity,
@@ -101,7 +100,6 @@ export default async function ActivityLinkPage({ params }: PageProps) {
   return (
     <>
       <ActivityAppHandoff rideId={id} />
-      <SiteHeader />
       <main className="mx-auto flex min-h-[70vh] w-full max-w-3xl flex-col items-center px-6 pb-16 pt-24 text-center sm:pt-28">
         {activity.polylineImageDark ? (
           <div className="mb-6 w-full max-w-sm overflow-hidden rounded-3xl border border-[color:var(--border)] bg-[color:var(--surface-2)]">
@@ -119,10 +117,6 @@ export default async function ActivityLinkPage({ params }: PageProps) {
             <span className="text-3xl font-semibold text-[color:var(--text-muted)]">↗</span>
           </div>
         )}
-
-        <p className="text-sm uppercase tracking-[0.2em] text-[color:var(--text-muted)]">
-          {siteName} activity
-        </p>
         <h1 className="mt-3 text-4xl font-semibold tracking-tight text-[color:var(--text)]">
           {activity.activityTitle}
         </h1>

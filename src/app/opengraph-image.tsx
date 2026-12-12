@@ -3,7 +3,7 @@ import { ImageResponse } from "next/og";
 import { getLogoDataUrl } from "@/lib/og-logo";
 import { siteName, siteTagline } from "@/lib/site-config";
 
-export const alt = `${siteName} — ${siteTagline}`;
+export const alt = `${siteName}: motorcycle ride tracker and GPS lap timer`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -42,10 +42,10 @@ export default async function OpenGraphImage() {
 
           <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
             <div style={{ fontSize: 26, fontWeight: 700, lineHeight: 1.2, letterSpacing: -0.5 }}>
-              For bike & car enthusiasts
+              Motorcycle ride tracker & GPS lap timer
             </div>
             <div style={{ fontSize: 15, color: "#9ca99a", lineHeight: 1.35 }}>
-              Ride tracking first · recaps · garage stats · progress
+              Sprints, laps and crews. Free on iPhone and Android.
             </div>
           </div>
 

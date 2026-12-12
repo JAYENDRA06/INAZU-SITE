@@ -1,18 +1,40 @@
+import Image from "next/image";
 import { appStoreUrl, playStoreUrl } from "@/lib/site-config";
+import { APP_SCREENS } from "@/lib/home-videos";
 
 export function HomeDownload() {
   return (
-    <section id="download" className="scroll-mt-20 border-t border-(--border-soft) py-20 sm:py-28">
-      <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
-        <h2 className="font-display text-3xl font-bold text-(--text-strong) sm:text-5xl">Get INAZU</h2>
-        <p className="mx-auto mt-3 max-w-xs text-sm text-(--text-muted)">Free on iPhone and Android.</p>
-        <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary min-w-44">
-            App Store
-          </a>
-          <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost min-w-44">
-            Google Play
-          </a>
+    <section id="download" className="band" aria-labelledby="download-title">
+      <div className="container band__grid">
+        <div>
+          <h2 id="download-title">Get INAZU. Ride tonight.</h2>
+          <div className="hero__actions">
+            <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+              Download on the App Store
+            </a>
+            <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+              Get it on Google Play
+            </a>
+          </div>
+          <dl>
+            <div>
+              <dt>iPhone</dt>
+              <dd>iOS 15.1 or later</dd>
+            </div>
+            <div>
+              <dt>Android</dt>
+              <dd>Android 7.0 or later</dd>
+            </div>
+          </dl>
+        </div>
+        <div className="shot">
+          <Image
+            src={APP_SCREENS.stats}
+            alt="Your stats in INAZU: highlights, this week and the past 12 weeks of distance"
+            width={384}
+            height={832}
+            sizes="288px"
+          />
         </div>
       </div>
     </section>

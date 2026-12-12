@@ -6,7 +6,6 @@ import { DownloadCta, ContentPageShell, RelatedPages } from "@/components/conten
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { getLandingPage, landingPageSlugs, landingPages } from "@/content/landing-pages";
 import { buildPageMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/structured-data";
@@ -65,7 +64,6 @@ export default async function LandingPage({ params }: PageProps) {
           }),
         ]}
       />
-      <SiteHeader />
       <ContentPageShell>
         <SectionHeading
           eyebrow={page.eyebrow}
@@ -104,11 +102,11 @@ export default async function LandingPage({ params }: PageProps) {
 
         <p className="mt-8 text-sm text-(--text-muted)">
           Questions? See the{" "}
-          <Link href="/faq" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/faq" className="text-(--accent-line) underline-offset-2 hover:underline">
             FAQ
           </Link>{" "}
           or{" "}
-          <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
             contact support
           </Link>
           .

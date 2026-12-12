@@ -2,11 +2,9 @@ import Link from "next/link";
 
 import { buildActivityWebUrl } from "@/lib/activity-links";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import {
   appStoreUrl,
   playStoreUrl,
-  siteName,
 } from "@/lib/site-config";
 
 type Props = {
@@ -20,15 +18,10 @@ export function ActivityLinkFallback({ rideId, title }: Props) {
 
   return (
     <>
-      <SiteHeader />
       <main className="mx-auto flex min-h-[70vh] w-full max-w-3xl flex-col items-center px-6 pb-16 pt-24 text-center sm:pt-28">
         <div className="mb-6 flex h-24 w-24 items-center justify-center overflow-hidden rounded-3xl border border-[color:var(--border)] bg-[color:var(--surface-2)]">
           <span className="text-3xl font-semibold text-[color:var(--text-muted)]">↗</span>
         </div>
-
-        <p className="text-sm uppercase tracking-[0.2em] text-[color:var(--text-muted)]">
-          {siteName} activity
-        </p>
         <h1 className="mt-3 text-4xl font-semibold tracking-tight text-[color:var(--text)]">
           {heading}
         </h1>

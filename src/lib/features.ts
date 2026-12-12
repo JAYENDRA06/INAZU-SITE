@@ -1,22 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import {
-  Flag,
-  Gauge,
-  Images,
-  MapPinned,
-  Share2,
-  Signal,
-  Trophy,
-  UsersRound,
-  Wrench,
-} from "lucide-react";
-
-export type LiveFeature = {
-  key: string;
-  icon: LucideIcon;
-  title: string;
-  description: string;
-};
+import { Share2 } from "lucide-react";
 
 export type PlannedFeature = {
   key: string;
@@ -24,66 +7,6 @@ export type PlannedFeature = {
   title: string;
   description: string;
 };
-
-export const liveFeatures: LiveFeature[] = [
-  {
-    key: "modes",
-    icon: Flag,
-    title: "Standard, Sprint & Circuit",
-    description:
-      "Ride anywhere, race the clock to a finish pin, or draw a gate and time every lap.",
-  },
-  {
-    key: "crews",
-    icon: UsersRound,
-    title: "Crews & group rides",
-    description:
-      "Invite your people, post a ride in any mode, RSVP, then share photos and a leaderboard for it.",
-  },
-  {
-    key: "leaderboards",
-    icon: Trophy,
-    title: "Leaderboards",
-    description:
-      "Global and following boards by distance, top speed, ride count, or moving time. Every group ride gets its own.",
-  },
-  {
-    key: "gps-tracking",
-    icon: Signal,
-    title: "Live GPS tracking",
-    description: "Live map, speed, and distance. Keeps recording when you lock your phone.",
-  },
-  {
-    key: "garage",
-    icon: Wrench,
-    title: "Garage",
-    description: "Add your bikes and cars, then pick one before each ride.",
-  },
-  {
-    key: "memories",
-    icon: Images,
-    title: "Memories",
-    description: "Add photos to your rides. Group rides get a shared album.",
-  },
-  {
-    key: "sharing",
-    icon: Share2,
-    title: "Share the session",
-    description: "Ride cards for Instagram Stories and WhatsApp, plus profile and ride links.",
-  },
-  {
-    key: "places",
-    icon: MapPinned,
-    title: "Ride history",
-    description: "Every ride saved with its route, stats, speed chart, and notes.",
-  },
-  {
-    key: "stats",
-    icon: Gauge,
-    title: "Weekly & all-time stats",
-    description: "Weekly charts, a monthly calendar, and your all-time bests.",
-  },
-];
 
 export const plannedFeatures: PlannedFeature[] = [
   {

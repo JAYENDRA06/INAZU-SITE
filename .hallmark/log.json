@@ -1,0 +1,33 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Workbench",
+  "theme": "brand",
+  "axes": "dark/geometric-sans/chromatic-lime",
+  "hero": "Counter",
+  "nav": "slab",
+  "footer": "index columns",
+  "imagery": "screenshots 5 (walkthrough video) + app tour loop",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "workbench-counter-bento-pinned-steps-table-index-band",
+  "sections": [
+   "hero",
+   "bento",
+   "pinned",
+   "steps",
+   "table",
+   "index",
+   "band",
+   "footer"
+  ],
+  "signature": "Hairline gate: kart circuit scrubbed by the pointer",
+  "waived": [
+   "47b"
+  ],
+  "prompt": "INAZU GPS ride tracker for motorcycles and cars",
+  "date": "2026-12-07"
+ }
+]

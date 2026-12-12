@@ -5,7 +5,6 @@ import { ContentPageShell } from "@/components/content-page";
 import { JsonLd } from "@/components/json-ld";
 import { SectionHeading } from "@/components/section-heading";
 import { SiteFooter } from "@/components/site-footer";
-import { SiteHeader } from "@/components/site-header";
 import { buildPageMetadata } from "@/lib/seo";
 import { supportEmail } from "@/lib/site-config";
 import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/structured-data";
@@ -68,7 +67,6 @@ export default function DeleteAccountPage() {
           }),
         ]}
       />
-      <SiteHeader />
       <ContentPageShell>
         <SectionHeading
           eyebrow="Account & privacy"
@@ -78,7 +76,7 @@ export default function DeleteAccountPage() {
         />
 
         <section className="mt-10 surface-card space-y-4 rounded-3xl p-6 sm:p-8">
-          <h2 className="font-display text-xl font-bold text-(--text-strong)">Option 1 — Delete in the app</h2>
+          <h2 className="font-display text-xl font-bold text-(--text-strong)">Option 1: delete in the app</h2>
           <ol className="list-decimal space-y-3 pl-6 text-sm leading-7 text-(--text-muted)">
             <li>Open INAZU on your phone.</li>
             <li>Go to <strong className="text-(--text-strong)">Settings</strong>.</li>
@@ -91,14 +89,14 @@ export default function DeleteAccountPage() {
         </section>
 
         <section className="mt-6 surface-card space-y-4 rounded-3xl p-6 sm:p-8">
-          <h2 className="font-display text-xl font-bold text-(--text-strong)">Option 2 — Request by email</h2>
+          <h2 className="font-display text-xl font-bold text-(--text-strong)">Option 2: request by email</h2>
           <p className="text-sm leading-7 text-(--text-muted)">
             If you cannot access the app, email us from the address linked to your INAZU account. Include the email
             you used to register so we can verify ownership.
           </p>
           <a
             href={mailto}
-            className="inline-flex text-base font-semibold text-(--accent) underline-offset-2 hover:underline"
+            className="inline-flex text-base font-semibold text-(--accent-line) underline-offset-2 hover:underline"
           >
             {supportEmail}
           </a>
@@ -146,15 +144,15 @@ export default function DeleteAccountPage() {
 
         <p className="mt-10 text-sm leading-7 text-(--text-muted)">
           For more detail, see our{" "}
-          <Link href="/privacy" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/privacy" className="text-(--accent-line) underline-offset-2 hover:underline">
             Privacy Policy
           </Link>{" "}
           and{" "}
-          <Link href="/terms" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/terms" className="text-(--accent-line) underline-offset-2 hover:underline">
             Terms & Conditions
           </Link>
           . Questions?{" "}
-          <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
             Contact support
           </Link>
           .
