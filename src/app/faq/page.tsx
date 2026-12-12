@@ -72,7 +72,7 @@ export default function FaqPage() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent)"
+                  className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent-line)"
                 >
                   {link.label}
                 </Link>
@@ -85,11 +85,11 @@ export default function FaqPage() {
           <h2 className="font-display text-xl font-bold text-(--text-strong)">Still need help?</h2>
           <p className="mt-3 leading-7 text-(--text-muted)">
             Email{" "}
-            <a href="mailto:support@inazu.app" className="text-(--accent) underline-offset-2 hover:underline">
+            <a href="mailto:support@inazu.app" className="text-(--accent-line) underline-offset-2 hover:underline">
               support@inazu.app
             </a>{" "}
             or visit the{" "}
-            <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+            <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
               Support page
             </Link>
             .

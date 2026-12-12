@@ -96,7 +96,7 @@ export default function DeleteAccountPage() {
           </p>
           <a
             href={mailto}
-            className="inline-flex text-base font-semibold text-(--accent) underline-offset-2 hover:underline"
+            className="inline-flex text-base font-semibold text-(--accent-line) underline-offset-2 hover:underline"
           >
             {supportEmail}
           </a>
@@ -144,15 +144,15 @@ export default function DeleteAccountPage() {
 
         <p className="mt-10 text-sm leading-7 text-(--text-muted)">
           For more detail, see our{" "}
-          <Link href="/privacy" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/privacy" className="text-(--accent-line) underline-offset-2 hover:underline">
             Privacy Policy
           </Link>{" "}
           and{" "}
-          <Link href="/terms" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/terms" className="text-(--accent-line) underline-offset-2 hover:underline">
             Terms & Conditions
           </Link>
           . Questions?{" "}
-          <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
             Contact support
           </Link>
           .

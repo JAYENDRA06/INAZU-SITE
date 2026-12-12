@@ -91,16 +91,16 @@ export default function AboutPage() {
             Questions, ideas, or crew stories? Write{" "}
             <a
               href={`mailto:${contactEmail}`}
-              className="text-(--accent) underline-offset-2 hover:underline"
+              className="text-(--accent-line) underline-offset-2 hover:underline"
             >
               {contactEmail}
             </a>
             . Or check the{" "}
-            <Link href="/faq" className="text-(--accent) underline-offset-2 hover:underline">
+            <Link href="/faq" className="text-(--accent-line) underline-offset-2 hover:underline">
               FAQ
             </Link>{" "}
             and{" "}
-            <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+            <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
               support
             </Link>{" "}
             pages.

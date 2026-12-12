@@ -26,7 +26,7 @@ function renderBlock(block: LegalBlock, index: number) {
     return (
       <p key={index} className="leading-7">
         {block.label ? `${block.label} ` : null}
-        <a href={`mailto:${block.address}`} className="text-(--accent) underline-offset-2 hover:underline">
+        <a href={`mailto:${block.address}`} className="text-(--accent-line) underline-offset-2 hover:underline">
           {block.address}
         </a>
       </p>

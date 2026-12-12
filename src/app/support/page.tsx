@@ -87,7 +87,7 @@ export default function SupportPage() {
             </p>
             <a
               href={`mailto:${supportEmail}`}
-              className="inline-flex text-base font-semibold text-(--accent) underline-offset-2 hover:underline"
+              className="inline-flex text-base font-semibold text-(--accent-line) underline-offset-2 hover:underline"
             >
               {supportEmail}
             </a>
@@ -102,7 +102,7 @@ export default function SupportPage() {
                   <p className="mt-2 text-sm leading-7">{item.body}</p>
                   <Link
                     href={item.href}
-                    className="mt-3 inline-block text-sm font-semibold text-(--accent) underline-offset-2 hover:underline"
+                    className="mt-3 inline-block text-sm font-semibold text-(--accent-line) underline-offset-2 hover:underline"
                   >
                     Learn more
                   </Link>
@@ -114,7 +114,7 @@ export default function SupportPage() {
           <section className="space-y-4">
             <div className="flex items-end justify-between gap-4">
               <h2 className="text-lg font-semibold text-(--text-strong)">Common questions</h2>
-              <Link href="/faq" className="text-sm font-semibold text-(--accent) underline-offset-2 hover:underline">
+              <Link href="/faq" className="text-sm font-semibold text-(--accent-line) underline-offset-2 hover:underline">
                 View all FAQ
               </Link>
             </div>
@@ -135,7 +135,7 @@ export default function SupportPage() {
                 <li key={page.slug}>
                   <Link
                     href={`/${page.slug}`}
-                    className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent)"
+                    className="block rounded-xl border border-(--border-soft) bg-(--surface-soft) px-4 py-3 text-sm font-medium text-(--text-strong) transition hover:border-(--accent-line)"
                   >
                     {page.title}
                   </Link>
@@ -148,11 +148,11 @@ export default function SupportPage() {
             <h2 className="text-lg font-semibold text-(--text-strong)">Policies</h2>
             <p className="leading-7">
               For legal and privacy information, see our{" "}
-              <Link href="/privacy" className="text-(--accent) underline-offset-2 hover:underline">
+              <Link href="/privacy" className="text-(--accent-line) underline-offset-2 hover:underline">
                 Privacy Policy
               </Link>{" "}
               and{" "}
-              <Link href="/terms" className="text-(--accent) underline-offset-2 hover:underline">
+              <Link href="/terms" className="text-(--accent-line) underline-offset-2 hover:underline">
                 Terms & Conditions
               </Link>
               .

@@ -102,11 +102,11 @@ export default async function LandingPage({ params }: PageProps) {
 
         <p className="mt-8 text-sm text-(--text-muted)">
           Questions? See the{" "}
-          <Link href="/faq" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/faq" className="text-(--accent-line) underline-offset-2 hover:underline">
             FAQ
           </Link>{" "}
           or{" "}
-          <Link href="/support" className="text-(--accent) underline-offset-2 hover:underline">
+          <Link href="/support" className="text-(--accent-line) underline-offset-2 hover:underline">
             contact support
           </Link>
           .

@@ -78,7 +78,7 @@ export function RelatedPages({ links }: RelatedPagesProps) {
           <li key={link.href}>
             <Link
               href={link.href}
-              className="block rounded-xl bg-(--surface) px-4 py-3 font-medium text-(--text-strong) transition-colors hover:text-(--accent)"
+              className="block rounded-xl bg-(--surface) px-4 py-3 font-medium text-(--text-strong) transition-colors hover:text-(--accent-line)"
             >
               {link.label}
             </Link>
