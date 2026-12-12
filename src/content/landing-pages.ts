@@ -1,8 +1,46 @@
+import { APP_SCREENS } from "@/lib/home-videos";
+
 export type LandingPageSection = {
   title: string;
   body: string;
   bullets?: string[];
+  link?: { label: string; href: string };
 };
+
+type LandingPageImage = { src: string; alt: string; width: number; height: number };
+
+const images = {
+  liveRide: {
+    src: APP_SCREENS.liveRide,
+    alt: "INAZU ride screen mid ride: the map with GPS acquired, distance and current speed, and Finish and Resume buttons",
+    width: 384,
+    height: 832,
+  },
+  rideDetail: {
+    src: APP_SCREENS.rideDetail,
+    alt: "A saved INAZU ride: route on the map, 9.13 km, 23 min 40 s moving, average speed and 89.9 km/h top speed",
+    width: 384,
+    height: 832,
+  },
+  speedChart: {
+    src: APP_SCREENS.speedChart,
+    alt: "Performance panel and speed chart for a saved ride in INAZU",
+    width: 384,
+    height: 832,
+  },
+  stats: {
+    src: APP_SCREENS.stats,
+    alt: "Rider stats in INAZU: longest ride, fastest speed, total distance, and weekly distance chart",
+    width: 384,
+    height: 832,
+  },
+  shareCard: {
+    src: APP_SCREENS.shareCard,
+    alt: "An INAZU share card with a ride's route map, distance, time, average speed, and top speed",
+    width: 554,
+    height: 988,
+  },
+} satisfies Record<string, LandingPageImage>;
 
 export type LandingPage = {
   slug: string;
@@ -11,6 +49,9 @@ export type LandingPage = {
   description: string;
   keywords: string[];
   intro: string;
+  image?: LandingPageImage;
+  /** Rows are [feature, INAZU, competitor]. Keep every claim checkable against the competitor's own pages. */
+  comparison?: { competitor: string; rows: [string, string, string][] };
   sections: LandingPageSection[];
   relatedSlugs: string[];
 };
@@ -19,7 +60,7 @@ export const landingPages: Record<string, LandingPage> = {
   "motorcycle-ride-tracker": {
     slug: "motorcycle-ride-tracker",
     eyebrow: "For riders",
-    title: "Motorcycle Ride Tracker for iPhone & Android",
+    title: "Free Motorcycle Ride Tracker for iPhone & Android",
     description:
       "Free motorcycle ride tracker for iPhone and Android. Live GPS route, speed, and distance, sprint and lap timing, ride recaps, and a garage for your bikes.",
     keywords: [
@@ -31,9 +72,13 @@ export const landingPages: Record<string, LandingPage> = {
       "gps motorcycle tracker",
       "motorcycle trip logger",
       "motorbike ride tracker app",
+      "track motorcycle rides free",
+      "motorcycle ride tracker no subscription",
+      "motorcycle ride log app",
     ],
     intro:
       "INAZU records every motorcycle ride with GPS: where you went, how fast, and for how long. Save the ride, look back at the route later, and keep all your bikes in one garage.",
+    image: images.liveRide,
     sections: [
       {
         title: "Live tracking on the road",
@@ -53,13 +98,35 @@ export const landingPages: Record<string, LandingPage> = {
         title: "Your garage, your bikes",
         body: "Add each motorcycle to your garage and pick one before you ride. Every ride is saved against the bike you used.",
       },
+      {
+        title: "How do I track motorcycle rides without a subscription?",
+        body: "Install INAZU, add your bike to the garage, and tap start before you set off. Recording, ride history, crews, and leaderboards are all free, with no limit on how many rides you save.",
+      },
+      {
+        title: "Does it record with the phone in my pocket?",
+        body: "Yes. Start the ride, lock the phone, and put it in a pocket, tank bag, or mount. INAZU keeps recording with the screen off, which also saves battery compared with leaving the map open.",
+      },
+      {
+        title: "Can I record a group motorcycle ride?",
+        body: "Yes. Create a crew, post the ride with a time and meeting point, and share the invite link. Everyone records on their own phone and the ride gets one leaderboard and one photo album.",
+        link: { label: "See how crews and group rides work", href: "/crews" },
+      },
+      {
+        title: "Is this an anti-theft GPS tracker?",
+        body: "No. INAZU records rides you start yourself, using your phone. It is not a device hidden on the bike, and it cannot find a stolen motorcycle.",
+      },
+      {
+        title: "Can I use Strava for motorcycle rides instead?",
+        body: "Strava's guidelines do not allow motorcycle activities. INAZU is built for them.",
+        link: { label: "Compare INAZU and Strava for motorcycles", href: "/strava-alternative-motorcycle" },
+      },
     ],
-    relatedSlugs: ["bike-ride-tracker", "ride-tracking", "vehicle-garage"],
+    relatedSlugs: ["strava-alternative-motorcycle", "ride-tracking", "vehicle-garage"],
   },
   "car-trip-tracker": {
     slug: "car-trip-tracker",
     eyebrow: "For drivers",
-    title: "Car Trip Tracker for iPhone & Android",
+    title: "Free Car Trip Tracker for iPhone & Android",
     description:
       "Free car trip tracker for iPhone and Android. Log drives with GPS, see your route and top speed, time laps on track days, and keep your cars in a garage.",
     keywords: [
@@ -71,9 +138,13 @@ export const landingPages: Record<string, LandingPage> = {
       "gps car trip logger",
       "road trip tracker app",
       "vehicle trip recorder iphone",
+      "track my drives app",
+      "app to record driving route and top speed",
+      "drive log app free",
     ],
     intro:
       "Log a scenic drive, a daily commute, or a weekend run. INAZU records the route with GPS, saves a recap, and keeps your cars next to your bikes in one garage.",
+    image: images.rideDetail,
     sections: [
       {
         title: "Track every drive with GPS",
@@ -93,13 +164,30 @@ export const landingPages: Record<string, LandingPage> = {
         title: "One profile for bikes and cars",
         body: "Keep cars and bikes in the same garage and track whichever one you take out today.",
       },
+      {
+        title: "How do I track my drives and top speed?",
+        body: "Add your car, start a session, and drive. When you finish, the saved trip shows the route, distance, moving time, average speed, top speed, and a speed chart you can scroll through.",
+      },
+      {
+        title: "Does it start recording automatically?",
+        body: "No. You tap start and finish yourself, so it never logs a trip you did not mean to record. Location is used only while a session is running.",
+      },
+      {
+        title: "Can I time laps in my car?",
+        body: "Yes, on a track day or private circuit. Draw a start/finish line on the map in Circuit mode and INAZU times each lap.",
+        link: { label: "More on the GPS lap timer", href: "/gps-lap-timer" },
+      },
+      {
+        title: "Can I use it as a mileage log for work?",
+        body: "It is not built for that. INAZU keeps your trip history in the app, but it does not export mileage reports or split business and personal trips. Use a dedicated mileage app for tax claims.",
+      },
     ],
     relatedSlugs: ["motorcycle-ride-tracker", "ride-tracking", "vehicle-garage"],
   },
   "bike-ride-tracker": {
     slug: "bike-ride-tracker",
     eyebrow: "For cyclists",
-    title: "Bike Ride Tracker for iPhone & Android",
+    title: "Free Bike Ride Tracker for iPhone & Android",
     description:
       "Free bicycle ride tracker for iPhone and Android. Record rides with GPS, see live speed and distance, save recaps, and track weekly progress.",
     keywords: [
@@ -111,9 +199,13 @@ export const landingPages: Record<string, LandingPage> = {
       "bicycle ride logger",
       "gps bike tracker free",
       "cycle ride tracking app",
+      "bike ride tracker no subscription",
+      "free cycling gps app",
+      "bike ride tracker without sensors",
     ],
     intro:
       "INAZU records your bike rides with GPS and shows speed and distance live on the map. No calorie counters or training plans. Just your rides.",
+    image: images.stats,
     sections: [
       {
         title: "Start riding, start tracking",
@@ -133,6 +225,19 @@ export const landingPages: Record<string, LandingPage> = {
         title: "Connect with other riders",
         body: "Search for riders, follow them, and compare on the leaderboards. Want privacy? Make your profile private.",
       },
+      {
+        title: "Do I need a bike computer or sensors?",
+        body: "No. Your phone's GPS gives you route, distance, and speed. INAZU does not read heart rate, cadence, or power meters, so if you train by those numbers a bike computer is the better tool.",
+      },
+      {
+        title: "Is there a free bike ride tracker without a subscription?",
+        body: "INAZU is one. Recording, history, weekly charts, crews, and leaderboards are free.",
+      },
+      {
+        title: "Can I race friends on the same route?",
+        body: "Yes. Sprint mode times you to a finish pin you drop on the map, so friends can ride the same route and compare. Circuit mode times laps of a loop.",
+        link: { label: "See all three ride modes", href: "/ride-modes" },
+      },
     ],
     relatedSlugs: ["motorcycle-ride-tracker", "ride-tracking", "vehicle-garage"],
   },
@@ -151,9 +256,13 @@ export const landingPages: Record<string, LandingPage> = {
       "track rides iphone",
       "live gps ride tracking",
       "ride recorder app",
+      "ride tracker that works with screen off",
+      "gps ride tracker battery",
+      "free gps ride tracker no subscription",
     ],
     intro:
       "Start a ride, watch your route and stats update on the map, and save a recap when you stop. Everything else in INAZU is built on this.",
+    image: images.liveRide,
     sections: [
       {
         title: "How ride tracking works",
@@ -172,6 +281,19 @@ export const landingPages: Record<string, LandingPage> = {
       {
         title: "Free on iPhone and Android",
         body: "INAZU is free on the App Store (iOS 15.1+) and Google Play (Android 7.0+). Crews, group rides, and leaderboards are included.",
+      },
+      {
+        title: "Does GPS ride tracking drain the battery?",
+        body: "GPS uses power on any phone, and the screen uses a lot more. Start the ride and lock the phone, and INAZU keeps recording. For a full day out, carry a power bank or use a charging mount.",
+      },
+      {
+        title: "How accurate is phone GPS for speed and distance?",
+        body: "Good in the open, weaker near tall buildings, under thick trees, and in tunnels. Keep the phone where it has a view of the sky, and wait for the GPS signal before you set off.",
+      },
+      {
+        title: "Who can see my rides?",
+        body: "You decide. With a public profile, other riders can see your rides and stats. Set your profile to private to hide them.",
+        link: { label: "Read more about rider profiles", href: "/rider-profile" },
       },
     ],
     relatedSlugs: ["motorcycle-ride-tracker", "car-trip-tracker", "bike-ride-tracker"],
@@ -232,6 +354,7 @@ export const landingPages: Record<string, LandingPage> = {
     ],
     intro:
       "Every saved ride can become a share card with your route, stats, and vehicle. No screenshots or cropping.",
+    image: images.shareCard,
     sections: [
       {
         title: "Share from any saved ride",
@@ -310,6 +433,7 @@ export const landingPages: Record<string, LandingPage> = {
     ],
     intro:
       "Your INAZU profile shows your garage, stats, rides, and photos. Share the link with anyone.",
+    image: images.stats,
     sections: [
       {
         title: "Garage and stats in one place",
@@ -378,14 +502,240 @@ export const landingPages: Record<string, LandingPage> = {
         ],
       },
     ],
-    relatedSlugs: ["crews", "ride-tracking", "share-rides"],
+    relatedSlugs: ["gps-lap-timer", "crews", "ride-tracking"],
+  },
+  "gps-lap-timer": {
+    slug: "gps-lap-timer",
+    eyebrow: "Lap timer",
+    title: "GPS Lap Timer for Go-Karts & Track Days",
+    description:
+      "Free GPS lap timer for iPhone and Android. Draw a start/finish line on the map and INAZU times every lap. No beacon, no track list, no extra hardware.",
+    keywords: [
+      "gps lap timer",
+      "free lap timer app",
+      "go kart lap timer app",
+      "karting lap timer",
+      "track day lap timer",
+      "motorcycle lap timer app",
+      "lap timer app android",
+      "lap timer app iphone",
+    ],
+    intro:
+      "Turn your phone into a lap timer. Draw a start/finish line anywhere on the map, start the session, and INAZU logs a lap each time you cross it.",
+    image: images.speedChart,
+    sections: [
+      {
+        title: "How to time laps with your phone",
+        body: "Circuit mode needs a phone with GPS and an outdoor track. There is no track database to search, so it works at a local kart track or a private loop nobody has mapped.",
+        bullets: [
+          "Open the Ride tab and choose Circuit",
+          "Draw the start/finish gate across the track on the map",
+          "Start, put the phone away, and cross the gate to begin lap 1",
+          "See your current, last, and best lap during the session",
+          "Save it to look back at each lap",
+        ],
+      },
+      {
+        title: "Race your friends at the kart track",
+        body: "Post the session as a Circuit group ride in your crew. Everyone records on their own phone, and the results land on one leaderboard with a shared photo album.",
+      },
+      {
+        title: "How accurate is a phone GPS lap timer?",
+        body: "INAZU shows lap times to the second, which suits rental karts, practice, and friendly competition. Phone GPS is not a transponder. If you are chasing tenths, use a dedicated timing system or an app paired with an external GPS receiver. Indoor tracks block GPS, so Circuit works outdoors only.",
+      },
+    ],
+    relatedSlugs: ["ride-modes", "crews", "racechrono-alternative"],
+  },
+  "strava-alternative-motorcycle": {
+    slug: "strava-alternative-motorcycle",
+    eyebrow: "Compare",
+    title: "Strava Alternative for Motorcycles & Cars",
+    description:
+      "Strava does not allow motorcycle activities. INAZU is a free alternative for motorcycles and cars, with GPS tracking, crews, leaderboards, and ride cards.",
+    keywords: [
+      "strava alternative motorcycle",
+      "strava for motorcycles",
+      "strava for bikers",
+      "strava for cars",
+      "apps like strava for motorcycle",
+      "can you use strava on a motorcycle",
+    ],
+    intro:
+      "Strava is built for human-powered sport, and its guidelines say motorcycle activities are not allowed. INAZU gives riders and drivers the parts they miss: tracked rides, friends, leaderboards, and something to share.",
+    image: images.rideDetail,
+    comparison: {
+      competitor: "Strava",
+      rows: [
+        ["Made for", "Motorcycles, cars, bicycles", "Running, cycling, and other sports"],
+        ["Motorcycle activities", "Yes", "Not allowed"],
+        ["Racing a route", "Sprint to a finish pin you drop", "Segments"],
+        ["Lap timing on a gate you draw", "Yes, Circuit mode", "Not listed"],
+        ["Groups", "Crews with a leaderboard for each ride", "Clubs"],
+        ["Training analysis and watch sync", "No", "Yes"],
+        ["Price", "Free", "Free, with a paid subscription"],
+      ],
+    },
+    sections: [
+      {
+        title: "Can you use Strava on a motorcycle?",
+        body: "Not under its rules. Strava's segment leaderboard guidelines state that motorcycle activities are not allowed and that you cannot log them as a Ride or E-Bike Ride. Motorbike speeds would also wreck the leaderboards for cyclists.",
+      },
+      {
+        title: "What INAZU does instead",
+        body: "Record any ride or drive with GPS, save the route with a speed chart and photos, and share a ride card to Instagram Stories or WhatsApp.",
+        bullets: [
+          "Follow riders and compare on leaderboards",
+          "Start a crew and post group rides",
+          "Keep every bike and car in one garage",
+          "Keep your profile private if you prefer",
+        ],
+      },
+      {
+        title: "When to stay with Strava",
+        body: "If you mostly run or cycle and want training analysis, heart rate, or smartwatch sync, Strava is the better fit. Plenty of people keep Strava for the bicycle and use INAZU for the motorbike.",
+      },
+    ],
+    relatedSlugs: ["motorcycle-ride-tracker", "crews", "rever-alternative"],
+  },
+  "rever-alternative": {
+    slug: "rever-alternative",
+    eyebrow: "Compare",
+    title: "REVER Alternative: Free Ride Tracker",
+    description:
+      "Comparing REVER and INAZU? INAZU is a free motorcycle ride tracker with sprint races, lap timing, and crew leaderboards. See what each app does better.",
+    keywords: [
+      "rever alternative",
+      "apps like rever",
+      "rever app alternative free",
+      "inazu vs rever",
+      "free motorcycle ride tracker",
+    ],
+    intro:
+      "REVER plans and navigates motorcycle and off-road trips. INAZU records the ride and turns it into a contest with your crew. Which one fits depends on what you want before and after the ride.",
+    image: images.liveRide,
+    comparison: {
+      competitor: "REVER",
+      rows: [
+        ["Best at", "Recording rides and racing friends", "Planning routes and navigating"],
+        ["Ride recording", "Yes", "Yes"],
+        ["Sprint to a finish pin", "Yes", "Not listed"],
+        ["Lap timing on a gate you draw", "Yes, Circuit mode", "Not listed"],
+        ["Route planner", "No", "Yes"],
+        ["Voice navigation, offline maps, GPX", "No", "Yes, with PRO"],
+        ["Vehicles", "Motorcycles, cars, bicycles", "Motorcycles, ATVs, 4x4s, snowmobiles"],
+        ["Price", "Free, no paid plan", "Free, with a paid PRO plan"],
+      ],
+    },
+    sections: [
+      {
+        title: "Choose INAZU if you ride with friends",
+        body: "Create a crew, send the invite link, and post a ride in Standard, Sprint, or Circuit mode. Each group ride gets its own leaderboard and photo album, and nothing sits behind a paid plan.",
+      },
+      {
+        title: "Choose REVER if you need a route planner",
+        body: "INAZU does not plan routes. For twisty-road routing, off-road planning, voice directions, or offline maps, REVER is built for that job.",
+      },
+      {
+        title: "You can use both",
+        body: "Plan the trip in one app and record it in INAZU. It keeps recording with the screen off or while another app is open.",
+      },
+    ],
+    relatedSlugs: ["motorcycle-ride-tracker", "crews", "calimoto-alternative"],
+  },
+  "calimoto-alternative": {
+    slug: "calimoto-alternative",
+    eyebrow: "Compare",
+    title: "calimoto Alternative for Tracking Rides",
+    description:
+      "Looking for a calimoto alternative to record rides for free? INAZU tracks route, speed, and distance, and adds crews, sprints, and lap timing.",
+    keywords: [
+      "calimoto alternative",
+      "calimoto alternative free",
+      "apps like calimoto",
+      "inazu vs calimoto",
+      "free motorcycle tracking app",
+    ],
+    intro:
+      "calimoto finds you a curvy road and guides you along it. INAZU is for the ride itself: record it, compare it with friends, and share it. If recording is all you need, you can do it free.",
+    image: images.rideDetail,
+    comparison: {
+      competitor: "calimoto",
+      rows: [
+        ["Best at", "Recording rides and racing friends", "Finding and navigating twisty roads"],
+        ["Ride recording", "Yes, free", "Yes"],
+        ["Crews with a leaderboard for each ride", "Yes", "Not listed"],
+        ["Sprint and lap timing", "Yes", "Not listed"],
+        ["Twisty route planner", "No", "Yes"],
+        ["Voice navigation and offline maps", "No", "Yes, offline maps with Premium"],
+        ["Lean angle", "No", "Yes, with Premium"],
+        ["Price", "Free, no paid plan", "Free, with paid Premium"],
+      ],
+    },
+    sections: [
+      {
+        title: "Choose INAZU to record and compare",
+        body: "Every ride keeps its route, top speed, moving time, speed chart, photos, and the bike you rode. Crews and leaderboards let you settle who covered the most ground.",
+      },
+      {
+        title: "Choose calimoto to find the road",
+        body: "INAZU does not plan routes or measure lean angle. If you want an app to build a curvy loop and talk you through it, calimoto is the right tool.",
+      },
+      {
+        title: "Works for cars and bicycles too",
+        body: "calimoto is for motorcycles. INAZU keeps your motorcycles, cars, and bicycles in one garage and saves each ride against the one you used.",
+      },
+    ],
+    relatedSlugs: ["motorcycle-ride-tracker", "share-rides", "rever-alternative"],
+  },
+  "racechrono-alternative": {
+    slug: "racechrono-alternative",
+    eyebrow: "Compare",
+    title: "RaceChrono Alternative: Simple Lap Timer",
+    description:
+      "A free, simpler alternative to RaceChrono for karting and casual track days. Draw a gate, time your laps, and race friends on one leaderboard.",
+    keywords: [
+      "racechrono alternative",
+      "harrys laptimer alternative",
+      "free lap timer app",
+      "apps like racechrono",
+      "inazu vs racechrono",
+      "simple karting lap timer",
+    ],
+    intro:
+      "RaceChrono is a serious data logger for motorsport. INAZU is for the other track day: you and your friends at the kart track, wanting lap times and a winner without a setup session.",
+    image: images.speedChart,
+    comparison: {
+      competitor: "RaceChrono Pro",
+      rows: [
+        ["Best at", "Casual laps with friends", "Motorsport data analysis"],
+        ["Draw your own start/finish line", "Yes", "Yes"],
+        ["Pre-made track library", "No", "Yes, over 2,600 tracks"],
+        ["Sectors and predictive timing", "No", "Yes"],
+        ["External GPS and OBD-II", "No", "Yes"],
+        ["Video with data overlay", "No", "Yes"],
+        ["Crews, group rides, shared albums", "Yes", "Not listed"],
+        ["Everyday ride tracking", "Yes", "Not its focus"],
+        ["Price", "Free", "Paid app"],
+      ],
+    },
+    sections: [
+      {
+        title: "Choose INAZU for karting with friends",
+        body: "Draw the gate, post a Circuit group ride, and everyone's session lands on the same leaderboard. Between track days, the same app records your normal rides and drives.",
+      },
+      {
+        title: "Choose RaceChrono to find tenths",
+        body: "INAZU shows laps to the second using your phone's GPS. If you want sector times, delta graphs, external GPS receivers, or video overlays, get RaceChrono or Harry's LapTimer.",
+      },
+    ],
+    relatedSlugs: ["gps-lap-timer", "ride-modes", "crews"],
   },
   crews: {
     slug: "crews",
     eyebrow: "Crews",
-    title: "Crews, Group Rides & Shared Leaderboards",
+    title: "Group Ride App for Motorcycles, Bikes & Cars",
     description:
-      "Create a crew, invite friends with a link, and post group rides in Standard, Sprint, or Circuit mode. Each ride gets its own leaderboard and photo album.",
+      "Free group ride app for iPhone and Android. Create a crew, invite friends with a link, and post rides that each get their own leaderboard and photo album.",
     keywords: [
       "inazu crews",
       "group ride app",

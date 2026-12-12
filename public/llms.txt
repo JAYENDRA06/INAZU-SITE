@@ -54,6 +54,14 @@ Global and following boards ranked by distance, top speed, ride count, or moving
 - Share rides: https://www.inazu.app/share-rides
 - Ride memories: https://www.inazu.app/ride-memories
 - Rider profile: https://www.inazu.app/rider-profile
+- GPS lap timer: https://www.inazu.app/gps-lap-timer
+
+## Comparisons
+
+- INAZU vs Strava for motorcycles: https://www.inazu.app/strava-alternative-motorcycle
+- INAZU vs REVER: https://www.inazu.app/rever-alternative
+- INAZU vs calimoto: https://www.inazu.app/calimoto-alternative
+- INAZU vs RaceChrono: https://www.inazu.app/racechrono-alternative
 
 ## Contact
 

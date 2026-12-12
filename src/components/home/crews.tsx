@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { HomeLeaderboardPreview } from "./leaderboard-preview";
 
 const steps = [
@@ -23,7 +24,7 @@ export function HomeCrews() {
           <div className="head">
             <h2 id="crews-title">Your circle. Your nights. Your board.</h2>
             <p className="lead">
-              Group rides in any mode, each with its own board and album.
+              <Link href="/crews">Group rides</Link> in any mode, each with its own board and album.
             </p>
           </div>
           <ol className="steps">
