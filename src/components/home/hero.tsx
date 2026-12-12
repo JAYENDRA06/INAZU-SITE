@@ -11,9 +11,9 @@ export function HomeHero() {
       <div className="hero__pin">
         <div className="container hero__grid">
           <div>
-            <h1 id="hero-title">Ride. Record. Rank.</h1>
+            <h1 id="hero-title">Ride. Record. Rank. Flex.</h1>
             <p className="lead">
-              Track every ride, time sprints and laps, and outrank your crew.
+              Track every ride, time sprints and laps, outrank your crew, then share it.
             </p>
             <div className="hero__actions">
               <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">

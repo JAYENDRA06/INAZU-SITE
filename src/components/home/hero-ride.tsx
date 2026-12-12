@@ -10,7 +10,8 @@ import { loadFigure, type HairlineWindow } from "./mode-figure";
  * Mirrors the `.hero` scrub rules in globals.css; without them (reduced motion, short screens,
  * no script) the hero is the app tour alone, as before.
  */
-const SCRUB = "(scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 37.5rem)";
+const SCRUB =
+  "(scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-width: 22rem) and (((pointer: fine) and (min-height: 37.5rem)) or ((pointer: coarse) and (min-device-height: 46rem) and (min-height: 30rem)))";
 
 // The saved "Night ride" in the app's own screenshots (see ride-tour.tsx).
 const KM = 9.13, SECONDS = 23 * 60 + 40, TOP = "89.9";
@@ -29,16 +30,17 @@ export function HeroRide() {
     const root = rootRef.current, stage = stageRef.current;
     const hero = root?.closest<HTMLElement>(".hero");
     const pin = root?.closest<HTMLElement>(".hero__pin");
-    if (!root || !stage || !hero || !pin || !window.matchMedia(SCRUB).matches) return;
-    // shortcut: decided once at load, so turning reduced motion on mid-visit needs a reload.
+    if (!root || !stage || !hero || !pin) return;
 
     const w = window as HairlineWindow;
+    const scrub = window.matchMedia(SCRUB);
     let seek: ((s: number, jump?: boolean) => void) | undefined;
     let destroy: (() => void) | undefined;
     let cancelled = false, frame = 0, ride = 0;
 
     const update = () => {
       frame = 0;
+      if (!scrub.matches) return;
       const top = parseFloat(getComputedStyle(pin).top) || 0;
       const travel = hero.offsetHeight - pin.offsetHeight;
       const p = travel > 0 ? clamp((top - hero.getBoundingClientRect().top) / travel) : 1;
@@ -58,26 +60,35 @@ export function HeroRide() {
     };
     const onScroll = () => { frame ||= requestAnimationFrame(update); };
 
-    update();
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
 
-    loadFigure(w, "route")
-      .then((fig) => {
-        if (cancelled || !w.HL) return;
-        w.HL.inject(document);
-        stage.setAttribute("data-hairline", fig.name);
-        const svg = w.HL.mk("svg", { viewBox: "0 0 400 320", "aria-hidden": "true" }, stage);
-        const handle = fig.mount({ stage, svg, read: { textContent: "" } }, 1); // hint 1: the whole road ahead, dashed
-        destroy = handle.destroy;
-        seek = handle.seek;
-        seek?.(ride, true);
-      })
-      .catch(() => {}); // the stats still play; the stage stays empty
+    // Follows the CSS when it changes mid-visit (rotation, reduced motion), so the stage is never left empty.
+    let asked = false;
+    const load = () => {
+      update();
+      if (asked || !scrub.matches) return;
+      asked = true;
+      loadFigure(w, "route")
+        .then((fig) => {
+          if (cancelled || !w.HL) return;
+          w.HL.inject(document);
+          stage.setAttribute("data-hairline", fig.name);
+          const svg = w.HL.mk("svg", { viewBox: "16 62 368 204", "aria-hidden": "true" }, stage);
+          const handle = fig.mount({ stage, svg, read: { textContent: "" } }, 1); // hint 1: the whole road ahead, dashed
+          destroy = handle.destroy;
+          seek = handle.seek;
+          seek?.(ride, true);
+        })
+        .catch(() => {}); // the stats still play; the stage stays empty
+    };
+    load();
+    scrub.addEventListener("change", load);
 
     return () => {
       cancelled = true;
       cancelAnimationFrame(frame);
+      scrub.removeEventListener("change", load);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       destroy?.();
